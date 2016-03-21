@@ -9,7 +9,7 @@
 |             | Elaboração do caso de negócio                          |17/03|18/03|Atrasada|
 |             | Elaborar Glossário                                     |17/03|18/03|Atrasada|
 |             | Identificar regras de negócio                          |17/03|18/03|Atrasada|
-|             | Elaborar modelo de caso de uso                         |17/03|18/03|Atrasada|
+|             | ~~Elaborar modelo de caso de uso~~                     |17/03|18/03|Concluída|
 |             | Identificar especificações suplementares               |19/03|19/03|Atrasada|
 |             | Elaborar documento de visão                            |20/03|23/03||
 |             | Criar plano de iteração 1                              |20/03|23/03||

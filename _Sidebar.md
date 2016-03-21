@@ -32,4 +32,4 @@
 
 # Cronograma de atividades
 
-[GoF](GoF)
+[Cronograma](Cronograma)

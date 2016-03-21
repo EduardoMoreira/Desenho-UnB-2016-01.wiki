@@ -30,6 +30,6 @@
 
 [Regras de Negócio](Regras-de-Negócio)
 
-# Padrões de Projeto
+# Cronograma de atividades
 
 [GoF](GoF)

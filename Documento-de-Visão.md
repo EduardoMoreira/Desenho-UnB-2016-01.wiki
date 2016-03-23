@@ -45,6 +45,14 @@ uma boa solução seria|Um sistema para planejar e gerir os recursos da fazenda
 
 ## 2.3. Sentença de Posição do Produto
 
+Para|Fazenda {nome_da_fazenda}
+-----|------------------------------
+Que|
+O| 
+Que|
+Ao contrário de|
+Nosso produto|
+
 # 3. Descrição dos Envolvidos e dos Usuários
 ## 3.1. Resumo dos Envolvidos
 ## 3.2. Resumo dos Usuários

@@ -47,11 +47,11 @@ uma boa solução seria|Um sistema para planejar e gerir os recursos da fazenda
 
 Para|Fazenda {nome_da_fazenda}
 -----|------------------------------
-Que|
-O| 
-Que|
-Ao contrário de|
-Nosso produto|
+Que| Necessita de um sistema de registro e gestão de seus recursos
+O| FarManager
+Que| auxiliará a gestão operacional e financeira da fazenda
+Ao contrário de| Planejamento informal e sem auxilio de ferramentas automatizadas
+Nosso produto| Proverá auxilio automatizado no registro e gestão dos recursos além de fornecer insumo para o planejamento da fazenda
 
 # 3. Descrição dos Envolvidos e dos Usuários
 ## 3.1. Resumo dos Envolvidos

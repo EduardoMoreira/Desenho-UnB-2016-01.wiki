@@ -37,7 +37,7 @@ VELOSO, Rui F. PLANEJAMENTO E GERÊNCIA DE FAZENDA: PRINCÍPIOS BÁSICOS PARA AV
 "Geralmente, um fazendeiro assume que embora o funcionamento de seu negócio seja dinâmico, com variáveis exógenas incontroláveis, é fácil memorizar os dados e informações sobre o mesmo" (VELOSO, 1997). Percebe-se pela afirmação anterior que no ano de 1997, na crença dos fazendeiros da época, a necessidade de um sistema de registros no contexto de uma fazenda era ínfima. Porém, nos dias atuais, com o crescimento da demanda por insumos agrícolas e consequente crescimento dos agronegócios, essa necessidade se faz bastaste presente. Nesse contexto, a aplicação FarManager tem como proposta não apenas ser um sistema de registro de informações, mas sim um sistema de gestão operacional e financeira através de análises e geração de relatórios que auxiliarão no planejamento e gerência de uma fazenda.
 ## 2.2. Descrição do Problema
 
-O problema de|Ineficiência na gestão de uma fazenda
+O problema de|Ineficiência na gestão da fazenda
 -------------|-------------------------------------
 afeta|Fazendeiro, funcionários e consumidores relacionados direta e indiretamente à fazenda
 cujo impacto é|Estar suscetível à uma série de situações críticas que poderiam ser evitadas |

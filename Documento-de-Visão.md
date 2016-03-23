@@ -1,15 +1,40 @@
+### **Versão 0.1**
+
+### Histórico da Revisão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+21/03/2016|0.1|Criação do documento|Matheus Silva e Eduardo Moreira
+
+
+
 # 1. Introdução
 ## 1.1. Finalidade
 <qual a finalidade deste documento?>
-A finalidade deste documento é elucidar e esclarecer os aspectos relacionados à aplicação Farmanager.
+A finalidade deste documento é fornecer uma visão geral da aplicação FarManager a partir da coleta, análise e delimitação das necessidades e macro-funcionalidades do _software_. Além disso, objetiva-se apresentar as razões pelas quais o sistema será construído.
 ## 1.2. Escopo
-
+A aplicação FarManager destina-se à gestão operacional e financeira de uma fazenda de criação de gado e produção de leite do Estado de Goiás.
 ## 1.3. Referências Bibliográficas
-
+VELOSO, Rui F. PLANEJAMENTO E GERÊNCIA DE FAZENDA: PRINCÍPIOS BÁSICOS PARA AVALIAÇÃO DE SISTEMAS AGROSSILVIPASTORIS NOS CERRADOS. 1997. Disponível em: <https://seer.sct.embrapa.br/index.php/cct/article/download/8964/5076>. Acesso em: 21 mar. 2016.
 ## 1.4. Visão Geral
+####Este documento está organizado em seções, que estão dispostas da seguinte maneira (Ocultando-se a presente seção):
+
+**Posicionamento** – Esta seção fornece informações acerca das oportunidades de negócios, problema da organização e da sentença de posição do produto.
+
+**Descrição dos Envolvidos e dos Usuários** – Esta seção apresenta uma panorama dos usuários e envolvidos no projeto e do ambiente no qual estes estão inseridos. Além de explicitar quais são suas principais necessidades.
+
+**Visão Geral do Produto** - Esta seção apresenta a perspectiva do produto e também suposições e dependências do mesmo.
+
+**Recursos do Produto** - Nesta seção estão listados os recursos de mais alto nível do produto juntamente com uma breve descrição dos mesmos.
+
+**Restrições** - Esta seção apresenta as restrições de design, restrições externas e as dependências do sistema.
+
+**Outros Requisitos do Produto** - Nesta seção estarão referenciados os artefatos que documentam os demais requisitos do produto.
+
+**Requisitos de Documentação** - Nesta seção será disponibilizado um link para um manual de utilização do FarManager.
 
 # 2. Posicionamento
 ## 2.1. Oportunidade de Negócio
+"Geralmente, um fazendeiro assume que embora o funcionamento de seu negócio seja dinâmico, com variáveis exógenas incontroláveis, é fácil memorizar os dados e informações sobre o mesmo" (VELOSO, 1997). Percebe-se pela afirmação anterior que no ano de 1997, na crença dos fazendeiros da época, a necessidade de um sistema de registros no contexto de uma fazenda era ínfima. Porém, nos dias atuais, com o crescimento da demanda por insumos agrícolas e consequente crescimento dos agronegócios, essa necessidade se faz bastaste presente. Nesse contexto, a aplicação FarManager tem como proposta ser não apenas um sistema de registro de informações, mas sim um sistema de gestão operacional e financeira através de análises e geração de relatórios que auxiliarão no planejamento e gerência da fazenda.
 ## 2.2. Descrição do Problema
 ## 2.3. Sentença de Posição do Produto
 

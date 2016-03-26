@@ -38,7 +38,7 @@ VELOSO, Rui F. PLANEJAMENTO E GERÊNCIA DE FAZENDA: PRINCÍPIOS BÁSICOS PARA AV
 ## 2.2. Descrição do Problema
 
 O problema de|Ineficiência na gestão da fazenda
--------------|-------------------------------------
+----|-------
 afeta|Fazendeiro, funcionários e consumidores relacionados direta e indiretamente à fazenda
 cujo impacto é|Estar suscetível à uma série de situações críticas que poderiam ser evitadas |
 uma boa solução seria|Um sistema para planejar e gerir os recursos da fazenda
@@ -46,16 +46,26 @@ uma boa solução seria|Um sistema para planejar e gerir os recursos da fazenda
 ## 2.3. Sentença de Posição do Produto
 
 Para|Fazenda {nome_da_fazenda}
------|------------------------------
-Que| Necessita de um sistema de registro e gestão de seus recursos
-O| FarManager
-Que| auxiliará a gestão operacional e financeira da fazenda
-Ao contrário de| Planejamento informal e sem auxilio de ferramentas automatizadas
-Nosso produto| Proverá auxilio automatizado no registro e gestão dos recursos além de fornecer insumo para o planejamento da fazenda
+----|---
+Que|Necessita de um sistema de registro e gestão de seus recursos
+O|FarManager
+Que|auxiliará a gestão operacional e financeira da fazenda
+Ao contrário de|Planejamento informal e sem auxilio de ferramentas automatizadas
+Nosso produto|Proverá auxilio automatizado no registro e gestão dos recursos além de fornecer insumo para o planejamento da fazenda
 
 # 3. Descrição dos Envolvidos e dos Usuários
 ## 3.1. Resumo dos Envolvidos
+Nome|Descrição|Responsabilidades
+----|-------|--------
+Desenvolvedores|Alunos da disciplina de Desenho de Software|Arquitetar e implementar o código da aplicação
+Professor|Professora da disciplina de Desenho de Software|Acompanhar e avaliar o desenvolvimento do projeto
+Monitor|Monitor da disciplina de Desenho de Software|Auxiliar a equipe de desenvolvimento e sanar eventuais dúvidas
+
 ## 3.2. Resumo dos Usuários
+Nome|Descrição|Responsabilidades
+----|-------|--------
+Dono de Fazendas Agropecuárias|Usuário final da aplicação|Explicitar suas necessidades e Validar o produto desenvolvido
+
 ## 3.3. Ambiente do Usuário
 ## 3.4. Perfis dos Envolvidos
 ## 3.5. Perfis dos Usuários

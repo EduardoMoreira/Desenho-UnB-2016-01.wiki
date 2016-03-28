@@ -2,7 +2,7 @@
 
 ### [Glossário](Glossário)
 
-[T](Glossary%3T)
+[T](Glossary-T)
 ### Modelagem do negócio
 
 [Regras de Negócio](Regras-de-Negócio)

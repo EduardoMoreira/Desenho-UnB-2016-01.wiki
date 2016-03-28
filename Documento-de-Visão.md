@@ -1,12 +1,13 @@
-### **Versão 0.3**
+### **Versão 0.5**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 21/03/2016|0.1|Criação do documento|Matheus Silva e Eduardo Moreira
 25/03/2016|0.2|Elaboração da seção 3.1 e 3.2|Eduardo Moreira
-28/03/2016|0.3|Elaboração da seção 3.3|Omar Junior
-28/03/2016|0.4|Elaboração da seção 3.4 e 3.5|Eduardo Moreira
+27/03/2016|0.3|Elaboração da seção 3.3|Omar Junior
+27/03/2016|0.4|Elaboração da seção 3.4 e 3.5|Eduardo Moreira
+28/03/2016|0.5|Elaboração da seção 3.6|Eduardo Moreira
 
 
 
@@ -38,8 +39,8 @@ VELOSO, Rui F. PLANEJAMENTO E GERÊNCIA DE FAZENDA: PRINCÍPIOS BÁSICOS PARA AV
 # 2. Posicionamento
 ## 2.1. Oportunidade de Negócio
 "Geralmente, um fazendeiro assume que embora o funcionamento de seu negócio seja dinâmico, com variáveis exógenas incontroláveis, é fácil memorizar os dados e informações sobre o mesmo" (VELOSO, 1997). Percebe-se pela afirmação anterior que no ano de 1997, na crença dos fazendeiros da época, a necessidade de um sistema de registros no contexto de uma fazenda era ínfima. Porém, nos dias atuais, com o crescimento da demanda por insumos agrícolas e consequente crescimento dos agronegócios, essa necessidade se faz bastaste presente. Nesse contexto, a aplicação FarManager tem como proposta não apenas ser um sistema de registro de informações, mas sim um sistema de gestão operacional e financeira através de análises e geração de relatórios que auxiliarão no planejamento e gerência de uma fazenda.
-## 2.2. Descrição do Problema
 
+## 2.2. Descrição do Problema
 O problema de|Ineficiência na gestão da fazenda
 ----|-------
 afeta|Fazendeiro, funcionários e consumidores relacionados direta e indiretamente à fazenda
@@ -75,24 +76,31 @@ O _software_ poderá ser utilizado em uma aplicação _desktop_ o qual será ins
 ## 3.4. Perfis dos Envolvidos
 ### 3.4.1 Desenvolvedores
 Representantes|Descrição|Tipo|Responsabilidades|Envolvimento
---------------|----------|----|-----------------|-----------
+--------------|---------|----|-----------------|------------
 Eduardo, Omar, Matheus e Ebenezer|Arquitetos e Desenvolvedores do Software|Estudantes entre o 7 e 9 semestre de Engenharia de Software na UnB|Projetar e Desenvolver o Software|Alto
 
 ### 3.4.2 Professor
 Representantes|Descrição|Tipo|Responsabilidades|Envolvimento
---------------|----------|----|-----------------|-----------
+--------------|---------|----|-----------------|------------
 Professora Milene Costa Serrano|Professora da matéria em que o projeto será desenvolvido|Professora da disciplina de Desenho de Software na Universidade de Brasília - FGA|Avaliar o desempenho do grupo|Médio
 
 ### 3.4.3 Monitores
 Representantes|Descrição|Tipo|Responsabilidades|Envolvimento
---------------|----------|----|-----------------|-----------
+--------------|---------|----|-----------------|------------
 Ítalo Paiva|Monitor da disciplina de Desenho de Software|Estudante no 7 semestre de Engenharia de Software na UnB|Auxiliar o grupo e retirar eventuais dúvidas|Médio
 
 ## 3.5. Perfis dos Usuários
 ### 3.5.1 Dono de Fazendas Agropecuárias
 Representantes|Descrição|Tipo|Responsabilidades|Envolvimento
---------------|----------|----|-----------------|-----------
+--------------|---------|----|-----------------|------------
 João Paulo|Dono de uma Fazenda em Goiás|Possui experiência de 10 anos com criação de gados|Fornecer necessidades que a aplicação deve atender|Alto
+
+## 3.6 Principais Necessidades dos Usuários ou dos Envolvidos
+Necessidade|Solução Atual|Solução Proposta
+-----------|-------------|----------------
+Controlar os gastos da fazenda|Dados são registrados, esporadicamente, em planilhas|Permitir o cadastro de todos os gastos detalhados da fazenda
+Registrar e armazenar os dados sobre os animais da fazenda|Não existe|Permitir o cadastro dos gados e seus dados detalhados
+Obter dados sobre a produtividade da fazenda|Realizado de maneira subjetiva|Criação de relatórios que facilitem a visualização da produtividade nas diferentes áreas da fazenda
 
 # 4. Visão Geral do Produto
 ## 4.1. Perspectiva do Produto

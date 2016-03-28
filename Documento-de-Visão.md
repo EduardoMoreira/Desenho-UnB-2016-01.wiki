@@ -6,6 +6,7 @@ Data|Versão|Descrição|Autor
 21/03/2016|0.1|Criação do documento|Matheus Silva e Eduardo Moreira
 25/03/2016|0.2|Elaboração da seção 3.1 e 3.2|Eduardo Moreira
 28/03/2016|0.3|Elaboração da seção 3.3|Omar Junior
+28/03/2016|0.4|Elaboração da seção 3.4 e 3.5|Eduardo Moreira
 
 
 
@@ -72,7 +73,26 @@ Dono de Fazendas Agropecuárias|Usuário final da aplicação|Explicitar suas ne
 O _software_ poderá ser utilizado em uma aplicação _desktop_ o qual será instalado em sistemas operacionais de computadores de mesa (ou _desktops_) ou portáteis (_laptops_ ou _notebooks_) - como _Windows_, _MacOS_ e distribuições _Linux_.
 
 ## 3.4. Perfis dos Envolvidos
+### 3.4.1 Desenvolvedores
+Representantes|Descrição|Tipo|Responsabilidades|Envolvimento
+--------------|----------|----|-----------------|-----------
+Eduardo, Omar, Matheus e Ebenezer|Arquitetos e Desenvolvedores do Software|Estudantes entre o 7 e 9 semestre de Engenharia de Software na UnB|Projetar e Desenvolver o Software|Alto
+
+### 3.4.2 Professor
+Representantes|Descrição|Tipo|Responsabilidades|Envolvimento
+--------------|----------|----|-----------------|-----------
+Professora Milene Costa Serrano|Professora da matéria em que o projeto será desenvolvido|Professora da disciplina de Desenho de Software na Universidade de Brasília - FGA|Avaliar o desempenho do grupo|Médio
+
+### 3.4.3 Monitores
+Representantes|Descrição|Tipo|Responsabilidades|Envolvimento
+--------------|----------|----|-----------------|-----------
+Ítalo Paiva|Monitor da disciplina de Desenho de Software|Estudante no 7 semestre de Engenharia de Software na UnB|Auxiliar o grupo e retirar eventuais dúvidas|Médio
+
 ## 3.5. Perfis dos Usuários
+### 3.5.1 Dono de Fazendas Agropecuárias
+Representantes|Descrição|Tipo|Responsabilidades|Envolvimento
+--------------|----------|----|-----------------|-----------
+João Paulo|Dono de uma Fazenda em Goiás|Possui experiência de 10 anos com criação de gados|Fornecer necessidades que a aplicação deve atender|Alto
 
 # 4. Visão Geral do Produto
 ## 4.1. Perspectiva do Produto

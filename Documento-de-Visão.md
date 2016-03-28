@@ -1,10 +1,11 @@
-### **Versão 0.1**
+### **Versão 0.3**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 21/03/2016|0.1|Criação do documento|Matheus Silva e Eduardo Moreira
-28/03/2016|0.2|Elaboração da seção 3.3|Omar Junior
+25/03/2016|0.2|Elaboração da seção 3.1 e 3.2|Eduardo Moreira
+28/03/2016|0.3|Elaboração da seção 3.3|Omar Junior
 
 
 

@@ -4,6 +4,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 21/03/2016|0.1|Criação do documento|Matheus Silva e Eduardo Moreira
+28/03/2016|0.2|Elaboração da partícula 3.3|Omar Junior
 
 
 
@@ -67,6 +68,8 @@ Nome|Descrição|Responsabilidades
 Dono de Fazendas Agropecuárias|Usuário final da aplicação|Explicitar suas necessidades e Validar o produto desenvolvido
 
 ## 3.3. Ambiente do Usuário
+O _software_ poderá ser utilizado em uma aplicação _desktop_ o qual será instalado em sistemas operacionais de computadores de mesa (ou _desktops_) ou portáteis (_laptops_ ou _notebooks_) - como _Windows_, _MacOS_ e distribuições _Linux_.
+
 ## 3.4. Perfis dos Envolvidos
 ## 3.5. Perfis dos Usuários
 

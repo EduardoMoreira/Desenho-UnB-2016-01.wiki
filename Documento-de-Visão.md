@@ -4,7 +4,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 21/03/2016|0.1|Criação do documento|Matheus Silva e Eduardo Moreira
-28/03/2016|0.2|Elaboração da partícula 3.3|Omar Junior
+28/03/2016|0.2|Elaboração da seção 3.3|Omar Junior
 
 
 

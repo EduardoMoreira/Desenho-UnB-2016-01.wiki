@@ -13,10 +13,9 @@ Data|Versão|Descrição|Autor
 
 # 1. Introdução
 ## 1.1. Finalidade
-<qual a finalidade deste documento?>
 A finalidade deste documento é fornecer uma visão geral da aplicação FarManager a partir da coleta, análise e delimitação das necessidades e macro-funcionalidades do _software_. Além disso, objetiva-se apresentar as razões pelas quais o sistema será construído.
 ## 1.2. Escopo
-A aplicação FarManager destina-se à gestão operacional e financeira de uma fazenda de criação de gado e produção de leite do Estado de Goiás.
+A aplicação FarManager destina-se à gestão operacional e financeira de uma fazenda de criação de gado e produção de leite no Estado de Goiás.
 ## 1.3. Referências Bibliográficas
 VELOSO, Rui F. PLANEJAMENTO E GERÊNCIA DE FAZENDA: PRINCÍPIOS BÁSICOS PARA AVALIAÇÃO DE SISTEMAS AGROSSILVIPASTORIS NOS CERRADOS. 1997. Disponível em: <https://seer.sct.embrapa.br/index.php/cct/article/download/8964/5076>. Acesso em: 21 mar. 2016.
 ## 1.4. Visão Geral
@@ -104,6 +103,7 @@ Obter dados sobre a produtividade da fazenda|Realizado de maneira subjetiva|Cria
 
 # 4. Visão Geral do Produto
 ## 4.1. Perspectiva do Produto
+
 ## 4.2. Resumo dos Recursos
 
 # 5. Recursos do Produto

@@ -1,3 +1,9 @@
+### Histórico da Revisão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+31/03/2016|0.1|Criação do documento|Ebenezer Andrade e Omar Junior
+
+
 #### Modelo de Domínio: Versão 0.1
 
 ***

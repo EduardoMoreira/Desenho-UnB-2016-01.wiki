@@ -40,9 +40,9 @@ A aplicação FarManager destina-se à gestão operacional e financeira de uma f
 ## 2.2. Descrição do Problema
 O problema de|Ineficiência na gestão da fazenda
 ----|-------
-afeta|Fazendeiro, funcionários e consumidores relacionados direta e indiretamente à fazenda
-cujo impacto é|Estar suscetível à uma série de situações críticas que poderiam ser evitadas |
-uma boa solução seria|Um sistema para planejar e gerir os recursos da fazenda
+afeta|Fazendeiro e funcionários
+cujo impacto é|Baixa visibilidade das atividades rurais a serem executadas
+uma boa solução seria|Criar um formato para auxiliar na visualização de planejamento e gestão dos recursos da fazenda
 
 ## 2.3. Sentença de Posição do Produto
 

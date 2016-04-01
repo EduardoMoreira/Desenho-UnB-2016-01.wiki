@@ -4,7 +4,7 @@ Data|Versão|Descrição|Autor
 25/03/2016|0.1|Criação do documento e criação do organograma|Ebenezer Andrade e Omar Junior
 
 
-#### Modelo de Domínio: Versão 0.1
+#### Organograma
 
 ***
 

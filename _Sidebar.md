@@ -24,4 +24,6 @@
 
 ### Gerência de Projeto
 
-[Cronograma](Cronograma)
+[Cronograma geral](Cronograma)
+
+[Plano de interação](Plano de interação)

@@ -113,9 +113,13 @@ Controlar os gastos da fazenda|Dados são registrados, esporadicamente, em plani
 Registrar e armazenar os dados sobre os animais da fazenda|Não existe|Permitir o cadastro dos gados e seus dados detalhados
 Obter dados sobre a produtividade da fazenda|Realizado de maneira subjetiva|Criação de relatórios que facilitem a visualização da produtividade nas diferentes áreas da fazenda
 
+---
+---
+---
+
 # 4. Visão Geral do Produto
 ## 4.1. Perspectiva do Produto
-O sistema irá auxiliar no controle, gestão e visibilidade
+O sistema irá auxiliar no controle, gestão e visibilidade do processo e planejamento de recursos de uma fazenda agropecuária.
 ## 4.2. Resumo dos Recursos
 
 # 5. Recursos do Produto

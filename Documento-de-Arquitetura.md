@@ -36,11 +36,13 @@ Este documento descreve os limites da arquitetura do sistema FarManager, que ser
 
 **Visão lógica** - Esta seção apresenta como será trabalhado a arquitetura da aplicação bem como a divisão dos pacotes.
 
----
-
 ## Representação da Arquitetura
 
-O sistema será desenvolvido de acordo com as camadas básicas para o desenvolvimento de aplicações web em java, seguindo o **Padrão MVC** - **Model**, **View** e **Controller**, onde pode ser modelada e implementada da seguinte forma.
+O sistema será desenvolvido de acordo com as camadas básicas para o desenvolvimento de aplicações desktop em java, seguindo o **Padrão MVC** - **Model**, **View** e **Controller**, onde pode ser modelada e implementada da seguinte forma.
+
+---
+---
+---
 
 * **View** - Representa a camada mais próxima do cliente que roda através dos browsers, em paginas HTML, JavaScript e CSS. É através dela que o usuário poderá fazer as requisições no sistema. 
 

@@ -16,9 +16,7 @@ Data|Versão|Descrição|Autor
 A finalidade deste documento é fornecer uma visão geral da aplicação FarManager a partir da coleta, análise e delimitação das necessidades e macro-funcionalidades do _software_. Além disso, objetiva-se apresentar as razões pelas quais o sistema será construído.
 ## 1.2. Escopo
 A aplicação FarManager destina-se à gestão operacional e financeira de uma fazenda de criação de gado e produção de leite no Estado de Goiás.
-## 1.3. Referências Bibliográficas
-VELOSO, Rui F. PLANEJAMENTO E GERÊNCIA DE FAZENDA: PRINCÍPIOS BÁSICOS PARA AVALIAÇÃO DE SISTEMAS AGROSSILVIPASTORIS NOS CERRADOS. 1997. Disponível em: <https://seer.sct.embrapa.br/index.php/cct/article/download/8964/5076>. Acesso em: 21 mar. 2016.
-## 1.4. Visão Geral
+## 1.3. Visão Geral
 ####Este documento está organizado em seções, que estão dispostas da seguinte maneira (Ocultando-se a presente seção):
 
 **Posicionamento** – Esta seção fornece informações acerca das oportunidades de negócios, problema da organização e da sentença de posição do produto.
@@ -112,3 +110,6 @@ Obter dados sobre a produtividade da fazenda|Realizado de maneira subjetiva|Cria
 
 # 7. Intervalos de Qualidade
 <Requisitos não funcionais>
+
+# 8. Referências Bibliográficas
+VELOSO, Rui F. PLANEJAMENTO E GERÊNCIA DE FAZENDA: PRINCÍPIOS BÁSICOS PARA AVALIAÇÃO DE SISTEMAS AGROSSILVIPASTORIS NOS CERRADOS. 1997. Disponível em: <https://seer.sct.embrapa.br/index.php/cct/article/download/8964/5076>. Acesso em: 21 mar. 2016.

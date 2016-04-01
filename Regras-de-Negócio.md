@@ -1,5 +1,10 @@
 ## Regras de Negócio
 
+### Histórico da Revisão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+31/03/2016|0.1|Criação do documento|Ebenezer Andrade e Omar Junior
+
 ###### Regras de negócio (regras de domínio) - ditam como um domínio ou negócio pode operar. Não são os requisitos de qualquer aplicação, apesar dos requisitos de uma aplicação serem frequentemente influenciados pelas regras de domínio.
 
 |*Identificador*|*Regra*     |*Mutabilidade*|*Fonte*| 

@@ -24,6 +24,8 @@
 
 ### Design
 
+[Documento de Arquitetura](Documento de Arquitetura)
+
 ### Gerência de Projeto
 
 [Cronograma geral](Cronograma)

@@ -1,3 +1,10 @@
+### **Versão 0.1**
+
+### Histórico da Revisão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+01/04/2016|0.1|Criação do documento|Matheus Silva e Omar Junior
+
 # Introdução
 
 Esse Documento contem os requisitos que influenciam mas não criam funcionalidades por si próprios do sistema Arcoplan Virtual. Sendo esses requisitos também não representados nos casos de uso.

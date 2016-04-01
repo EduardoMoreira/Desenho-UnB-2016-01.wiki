@@ -1,3 +1,10 @@
+### **Versão 0.6**
+
+### Histórico da Revisão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+21/03/2016|0.1|Criação do documento|Omar Junior
+
 # Introdução 
 
 ## Finalidade

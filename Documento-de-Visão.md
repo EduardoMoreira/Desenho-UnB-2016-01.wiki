@@ -1,4 +1,4 @@
-### **Versão 0.5**
+### **Versão 0.6**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
@@ -8,6 +8,7 @@ Data|Versão|Descrição|Autor
 27/03/2016|0.3|Elaboração da seção 3.3|Omar Junior
 27/03/2016|0.4|Elaboração da seção 3.4 e 3.5|Eduardo Moreira
 28/03/2016|0.5|Elaboração da seção 3.6|Eduardo Moreira
+31/03/2016|0.6|Revisão das seções 1.2, 2.2, 2.3, 3.1, 3.2|Ebenezer Andrade e Omar Junior
 
 
 
@@ -51,8 +52,8 @@ Para|Fazenda {nome_da_fazenda}
 Que|Necessita de um sistema de registro e gestão de seus recursos
 O|FarManager
 Que|auxiliará a gestão operacional e financeira da fazenda
-Ao contrário de|Planejamento informal e sem auxilio de ferramentas automatizadas
-Nosso produto|Proverá auxilio automatizado no registro e gestão dos recursos além de fornecer insumo para o planejamento da fazenda
+Ao contrário de|Planejamento informal e sem auxílio de ferramentas automatizadas
+Nosso produto|Proverá auxílio automatizado no registro e gestão dos recursos além de fornecer insumo para o planejamento da fazenda
 
 # 3. Descrição dos Envolvidos e dos Usuários
 ## 3.1. Resumo dos Envolvidos
@@ -61,11 +62,13 @@ Nome|Descrição|Responsabilidades
 Desenvolvedores|Alunos da disciplina de Desenho de Software|Arquitetar e implementar o código da aplicação
 Professor|Professora da disciplina de Desenho de Software|Acompanhar e avaliar o desenvolvimento do projeto
 Monitor|Monitor da disciplina de Desenho de Software|Auxiliar a equipe de desenvolvimento e sanar eventuais dúvidas
+Cliente|Proprietário do Produto|Apresentar as necessidades para a identificação das funcionalidades do sistema
 
 ## 3.2. Resumo dos Usuários
 Nome|Descrição|Responsabilidades
 ----|-------|--------
-Dono de Fazendas Agropecuárias|Usuário final da aplicação|Explicitar suas necessidades e Validar o produto desenvolvido
+Proprietário da Fazenda|Usuário final da aplicação|Preencher inventário, realizar análise financeira, criar planos estratégicos e acompanhar planejamento semanal
+Funcionário|Auxiliar no preenchimento do inventário, criar planos estratégicos e acompanhar planejamento semanal
 
 ## 3.3. Ambiente do Usuário
 O _software_ poderá ser utilizado em uma aplicação _desktop_ o qual será instalado em sistemas operacionais de computadores de mesa (ou _desktops_) ou portáteis (_laptops_ ou _notebooks_) - como _Windows_, _MacOS_ e distribuições _Linux_.

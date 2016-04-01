@@ -9,6 +9,7 @@ Data|Versão|Descrição|Autor
 27/03/2016|0.4|Elaboração da seção 3.4 e 3.5|Eduardo Moreira
 28/03/2016|0.5|Elaboração da seção 3.6|Eduardo Moreira
 31/03/2016|0.6|Revisão das seções 1.2, 2.2, 2.3, 3.1, 3.2, 3.4, 3.5|Ebenezer Andrade e Omar Junior
+01/04/2016|0.7|Elaboração da seção 4.1|Omar Junior
 
 
 
@@ -114,7 +115,7 @@ Obter dados sobre a produtividade da fazenda|Realizado de maneira subjetiva|Cria
 
 # 4. Visão Geral do Produto
 ## 4.1. Perspectiva do Produto
-
+O sistema irá auxiliar no controle, gestão e visibilidade
 ## 4.2. Resumo dos Recursos
 
 # 5. Recursos do Produto

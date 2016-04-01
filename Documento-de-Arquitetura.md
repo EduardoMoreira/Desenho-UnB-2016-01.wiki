@@ -3,7 +3,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-21/03/2016|0.1|Criação do documento|Omar Junior
+01/04/2016|0.1|Criação do documento|Omar Junior
 
 # Introdução 
 

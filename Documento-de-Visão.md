@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor
 27/03/2016|0.3|Elaboração da seção 3.3|Omar Junior
 27/03/2016|0.4|Elaboração da seção 3.4 e 3.5|Eduardo Moreira
 28/03/2016|0.5|Elaboração da seção 3.6|Eduardo Moreira
-31/03/2016|0.6|Revisão das seções 1.2, 2.2, 2.3, 3.1, 3.2|Ebenezer Andrade e Omar Junior
+31/03/2016|0.6|Revisão das seções 1.2, 2.2, 2.3, 3.1, 3.2, 3.4, 3.5|Ebenezer Andrade e Omar Junior
 
 
 
@@ -80,20 +80,30 @@ Representantes|Descrição|Tipo|Responsabilidades|Envolvimento
 Eduardo, Omar, Matheus e Ebenezer|Arquitetos e Desenvolvedores do Software|Estudantes entre o 7 e 9 semestre de Engenharia de Software na UnB|Projetar e Desenvolver o Software|Alto
 
 ### 3.4.2 Professor
-Representantes|Descrição|Tipo|Responsabilidades|Envolvimento
+Representante|Descrição|Tipo|Responsabilidades|Envolvimento
 --------------|---------|----|-----------------|------------
 Professora Milene Costa Serrano|Professora da matéria em que o projeto será desenvolvido|Professora da disciplina de Desenho de Software na Universidade de Brasília - FGA|Avaliar o desempenho do grupo|Médio
 
-### 3.4.3 Monitores
-Representantes|Descrição|Tipo|Responsabilidades|Envolvimento
+### 3.4.3 Monitor
+Representante|Descrição|Tipo|Responsabilidades|Envolvimento
 --------------|---------|----|-----------------|------------
 Ítalo Paiva|Monitor da disciplina de Desenho de Software|Estudante no 7 semestre de Engenharia de Software na UnB|Auxiliar o grupo e retirar eventuais dúvidas|Médio
 
-## 3.5. Perfis dos Usuários
-### 3.5.1 Dono de Fazendas Agropecuárias
-Representantes|Descrição|Tipo|Responsabilidades|Envolvimento
+### 3.4.4 Cliente
+Representante|Descrição|Tipo|Responsabilidades|Envolvimento
 --------------|---------|----|-----------------|------------
-João Paulo|Dono de uma Fazenda em Goiás|Possui experiência de 10 anos com criação de gados|Fornecer necessidades que a aplicação deve atender|Alto
+Anônimo|Proprietário do produto|Cliente|Apresentar as necessidades e fornecer insumos para a identificação das funcionalidades do sistema|Médio
+
+## 3.5. Perfis dos Usuários
+### 3.5.1 Dono da Fazenda
+Representante|Descrição|Tipo|Responsabilidades|Envolvimento
+--------------|---------|----|-----------------|------------
+Anônimo|Dono de uma Fazenda em Goiás|Possui experiência de 10 anos com criação de gados|Fornecer necessidades que a aplicação deve atender|Alto
+
+### 3.5.2 Funcionários
+Representante|Descrição|Tipo|Responsabilidades|Envolvimento
+--------------|---------|----|-----------------|------------
+Anônimo|Pessoas que trabalham na fazenda|Funcionários que exercem alguma função na fazenda|Auxiliar no preenchimento do inventário, criar planos estratégicos e acompanhar planejamento semanal|Alto
 
 ## 3.6 Principais Necessidades dos Usuários ou dos Envolvidos
 Necessidade|Solução Atual|Solução Proposta

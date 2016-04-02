@@ -4,34 +4,27 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 01/04/2016|0.1|Criação do documento|Matheus Silva e Omar Junior
+02/04/2016|0.2|Revisão da seção 2|Omar Junior
 
-# Introdução
+# 1. Introdução
 
-Esse Documento contem os requisitos que influenciam mas não criam funcionalidades por si próprios do sistema Arcoplan Virtual. Sendo esses requisitos também não representados nos casos de uso.
+Esse Documento contem os requisitos que influenciam mas não criam funcionalidades por si próprios do sistema FarManager. Sendo esses requisitos também não representados nos casos de uso.
 
-# Usabilidade
+# 2. Usabilidade
 
-  * **Requisito de Usabilidade 1**
+### 2.1. Requisito de Usabilidade 1
 
-  O Sistema deve possibilitar a todo momento a opção de ir para seção principal do sistema.
+O Sistema deverá mostrar sempre uma mensagem de resposta em tempo real após alguma ação, de forma a deixar o usuário ciente do que estará acontecendo.
 
-  * **Requisito de Usabilidade 2**
+### 2.2. Requisito de Usabilidade 2
 
-  O Sistema deverá mostrar sempre uma mensagem de resposta em tempo real após alguma ação, de forma a deixar o usuário ciente do que estará acontecendo.
+O usuário deverá realizar ações complexas no sistema com menos de 5 passos.
 
-  * **Requisito de Usabilidade 3**
+# 3. Confiabilidade
 
-  O usuário deverá realizar ações complexas no sistema com menos de 5 passos.
+### 3.1. Requisito de Confiabilidade 1**
 
-# Confiabilidade
-
-  * **Requisito de Confiabilidade 1**
-
-  O sistema deverá estar disponível 24 horas por dia.
-
-  * **Requisito de Confiabilidade 2**
-
-  O Sistema não deverá aceitar ataques do tipo sql injection.
+O sistema deverá estar disponível 24 horas por dia.
 
 # Desempenho
 

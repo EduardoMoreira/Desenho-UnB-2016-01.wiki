@@ -1,53 +1,65 @@
-### **Versão 0.1**
+### **Versão 1.0**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 01/04/2016|0.1|Criação do documento|Matheus Silva e Omar Junior
 02/04/2016|0.2|Revisão da seção 2|Omar Junior
+03/04/2016|1.0|Revisão da seção 1 e ajustes finais|Matheus Silva
 
 # 1. Introdução
 
-Esse Documento contem os requisitos que influenciam mas não criam funcionalidades por si próprios do sistema FarManager. Sendo esses requisitos também não representados nos casos de uso.
+Este Documento contém os requisitos não-funcionais (não documentados nos casos de uso) do sistema FarManager. Sendo estes categorizados de acordo com o modelo FURPS+.
+
+## 1.1. Finalidade
+
+Esta Especificação Suplementar tem por finalidade documentar e estruturar os requisitos que dizem respeito às restrições de comportamento e atributos de qualidade do sistema FarManager, servindo como base à equipe de desenvolvimento.
+
+## 1.2. Escopo
+
+Esta Especificação Suplementar guiará a equipe de desenvolvimento do FarManager na definição de uma arquitetura de software adequada ao projeto, buscando atender os requisitos aqui documentados.
+
+## 1.3. Definições, Acrônimos e Abreviações
+
+SGBD - sigla para Sistema Gerenciador de Banco de Dados: Conjunto de programas responsáveis por gerenciar um banco de dados.
+
+FURPS+ - sigla para _Functionality_ (Funcionalidade), _Usability_ (Usabilidade), _Reliability_ (Confiabilidade), _Performance_ (Desempenho), _Supportability_ (Suportabilidade): É um modelo para a classificação de requisitos.
 
 # 2. Usabilidade
 
-### 2.1. Requisito de Usabilidade 1
+## 2.1. Requisito de Usabilidade 1
 
-O Sistema deverá mostrar sempre uma mensagem de resposta em tempo real após alguma ação, de forma a deixar o usuário ciente do que estará acontecendo.
+O Sistema deverá mostrar sempre uma mensagem de resposta em tempo real após a execução de alguma ação, de forma a deixar o usuário ciente do que está acontecendo.
 
-### 2.2. Requisito de Usabilidade 2
+## 2.2. Requisito de Usabilidade 2
 
 O usuário deverá realizar ações complexas no sistema com menos de 5 passos.
 
 # 3. Confiabilidade
 
-### 3.1. Requisito de Confiabilidade 1**
+## 3.1. Requisito de Confiabilidade 1
 
 O sistema deverá estar disponível 24 horas por dia.
 
-# Desempenho
+## 3.2. Requisito de Confiabilidade 2
 
-  * **Requisito de Desempenho 1**
+O sistema deverá se recuperar de erros, retornando ao processo em execução anterior ao erro.
 
-  As páginas deverão ser carregadas em aproximadamente 1 segundo, considerando uma conexão de 10 mb/s.
+# 4. Desempenho
 
-  * **Requisito de Desempenho 2**
+## 4.1. Requisito de Desempenho 1
 
-  O sistema deverá suportar 100 usuários ao mesmo tempo, e deve ser possível aumentar esse número, caso necessário.
+O sistema deverá retornar os resultados das pesquisas do usuário em no máximo 3 segundos.
 
-# Suportabilidade
+# 5. Suportabilidade
 
-  * **Requisito de Suportabilidade 1**
+## 5.1. Requisito de Suportabilidade 1
 
-  O Sistema deverá ser executado em qualquer Sistema Operacional sendo necessario apenas um Browser.
+O sistema deverá seguir o padrão de codificação definidos no Artefato [Folha de Estilo](Folha de Estilo).
 
-  * **Requisito de Suportabilidade 2**
+## 5.2. Requisito de Suportabilidade 2
 
-  O Sistema deverá se adaptar a qualquer tamanho de tela.
+A linguagem de programação deverá ser multiplataforma.
 
-  * **Requisito de Suportabilidade 3**
+# 6. Restrições de Design
 
-  O Sistema deverá ser executado no Google Chrome 45 (ou superior), Internet Explorer 11.
-
-# Restrições de Design

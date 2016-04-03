@@ -1,3 +1,9 @@
+### **Versão 0.1**
+
+### Histórico da Revisão
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+03/04/2016|0.1|Criação do documento|Omar Junior
 
 # 1. Introdução
 [A introdução do Plano de Iteração deve fornecer uma visão geral de todo o documento. Ela deve incluir a finalidade, o escopo, as definições, os acrônimos, as abreviações, as referências e a visão geral deste Plano de Iteração.]

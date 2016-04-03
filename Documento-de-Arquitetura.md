@@ -4,6 +4,8 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 01/04/2016|0.1|Criação do documento|Omar Junior
+03/04/2016|0.2|Elaboração da seção 4.1|Omar Junior
+
 
 # 1. Introdução 
 
@@ -75,22 +77,20 @@ O sistema é composto pelos casos de uso apresentados na imagem a cima, cada qua
 
 # 4. Visão lógica
 
-Nesta seção estão representados os subsistemas e pacotes que constituem o modelo de
-design do Arcoplan Virtual, e também, sua decomposição em termos de camadas e hierarquia
-de pacotes.
+Nesta seção estão representados os subsistemas e pacotes que constituem o modelo de design do FarManager, e também, sua decomposição em termos de camadas e hierarquia de pacotes.
 
 ## 4.1. Visão Geral
 
 ![](http://imgur.com/1xJO8BN.png)
 
-A Figura acima ilustra o modelo de design arquitetural da aplicação Arcoplan Virtual. A estruturação dos pacotes se dá a partir do padrão MVC (Model-View-Controller), já apresentado nas seções anteriores, sendo View, Controller e Model pacotes de nível superior, dispostos hierarquicamente, que servem como “pilares” arquiteturais. 
-O funcionamento da aplicação se dará da seguinte forma: O cliente irá interagir com a camada View, que por sua vez enviará uma requisição por meio do navegador(Browser) para uma Controller especifica que manipulará dados (advindos da Base de dados) de um objeto da camada Model, processando-os e retornando para a View o resultado da operação requisitada pelo cliente.
+A Figura acima ilustra o modelo de design arquitetural da aplicação FarManager. A estruturação dos pacotes se dá a partir do padrão MVC (Model-View-Controller), já apresentado nas seções anteriores, sendo View, Controller e Model pacotes de nível superior, dispostos hierarquicamente, que servem como “pilares” arquiteturais.
+O funcionamento da aplicação se dará da seguinte forma: O cliente irá interagir com a camada View, que por sua vez enviará uma requisição para uma Controller específica que manipulará dados (advindos da Base de dados) de um objeto da camada Model, processando-os e retornando para a View o resultado da operação requisitada pelo cliente.
 
 ## 4.2. Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
 ![](http://imgur.com/wK93PoB.png)
 
-Nesta seção são descritos os sub-pacotes e classes que compõem os pacotes de nível superior ilutrados na Figura{id_figura} acima.
+Nesta seção são descritos os sub-pacotes e classes que compõem os pacotes de nível superior ilustrados na Figura{id_figura} acima.
 
 ### 4.2.1. View
 A View é composta por três sub-pacotes: JSP, CSS e JavaScript.

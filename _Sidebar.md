@@ -26,6 +26,8 @@
 
 [Documento de Arquitetura](Documento de Arquitetura)
 
+[Folha de Estilo](Folha de Estilo)
+
 ### Gerência de Projeto
 
 [Cronograma geral](Cronograma)

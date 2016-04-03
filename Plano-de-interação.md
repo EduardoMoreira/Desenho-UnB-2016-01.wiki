@@ -45,11 +45,7 @@ Busca e consolidação do Tema|Realizar escolha do tema através de reuniões in
 [Modelo de domínio](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Modelo%20de%20Dom%C3%ADnio)|Modelo de visualização dos conceitos de domínio|---
 [Especificação suplementar](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Especifica%C3%A7%C3%A3o%20Suplementar)|Requisitos que influenciam mas não criam funcionalidades por si próprios do sistema|---
 [Documento de Arquitetura](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Documento%20de%20Arquitetura)|Fornece uma visão geral da arquitetura do sistema|[Documento de Visão](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Documento%20de%20Vis%C3%A3o)[Especificação suplementar](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Especifica%C3%A7%C3%A3o%20Suplementar)
-
-
-
-
-[Diagramas detalhados mostrando linhas de tempo, marcos intermediários, quando o teste será iniciado, a versão beta, demonstrações, entre outros, referentes à iteração.]
+[Glossário](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Gloss%C3%A1rio)|lista de termos relevantes e suas definições|
 
 # 3. Recursos
 [Os recursos necessários à iteração - humanos, financeiros etc.]

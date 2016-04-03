@@ -16,13 +16,30 @@ Este Plano de Iteração é referente ao projeto da aplicação FarManager, apli
 ## 1.3. Definições, Acrônimos e Abreviações
 Para uma melhor comunicação com este Plano acesse o [Glossário](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Gloss%C3%A1rio) que contém os termos técnicos e não-técnicos comumente utilizados.
 
-## 1.s. Referências
-[Esta subseção deve fornecer uma lista completa de todos os documentos mencionados em qualquer outra parte do Plano de Iteração. Cada documento deverá ser identificado por título, número do relatório (se aplicável), data e organização de publicação. Especifique as fontes a partir das quais as referências podem ser obtidas. Essas informações podem ser fornecidas por um anexo ou outro documento.]
+## 1.4. Referências
+Documento|Descrição|Data de Criação|Autor
+---------|---------|---------------|-----
+Glossário|Lista de termos relevantes e suas definições. Visa minimizar esse problema de comunicação e ambiguidade nos requisitos |Criação do documento|Omar Junior
 
 ## 1.5. Visão Geral
-[Esta subseção descreve o que o restante do Plano de Iteração contém e explica como o documento está organizado.]
+#### Este documento está organizado em seções, que estão dispostas da seguinte maneira (Ocultando-se a presente seção):
+
+**Plano** – Esta seção fornece informações acerca do que será realizado nessa iteração do projeto. Ela será apresentada em marcos, pontos significativos do projeto, podendo ser eventos ou documentos que apresentam relevância ao projeto.
+
+**Recursos** – Esta seção apresenta os recursos necessário à iteração.
+
+**Casos de Uso** – Esta seção visa apresentar os casos de uso que serão desenvolvidos nesta iteração.
+
+**Critérios de Avaliação** – Esta seção apresenta quais os critérios utilizados para determinar a conclusão parcial ou total da iteração.
 
 # 2. Plano
+Marco|Descrição|Documento relacionado
+-----|---------|----------------
+Busca e consolidação do Tema|Realizar escolha do tema através de reuniões informais com a equipe do projeto||
+[Modelo de caso de uso](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Modelo%20de%20Caso%20de%20Uso)|Modelo da funcionalidade e ambiente do sistema|
+[Documento de Visão](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Documento%20de%20Vis%C3%A3o)|Fornecer uma visão geral da aplicação|[Modelo de caso de uso](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Modelo%20de%20Caso%20de%20Uso)
+
+
 [Diagramas detalhados mostrando linhas de tempo, marcos intermediários, quando o teste será iniciado, a versão beta, demonstrações, entre outros, referentes à iteração.]
 
 # 3. Recursos

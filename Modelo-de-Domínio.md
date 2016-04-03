@@ -3,8 +3,13 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 31/03/2016|0.1|Criação do documento e criação da primeira versão do modelo de domínio|Ebenezer Andrade e Omar Junior
 
+# 1. Definição
 
-#### Modelo de Domínio: Versão 0.1
+O modelo de domínio é uma visualização dos conceitos de domínio, sendo similar a um modelo estático de informações das entidades de domínio (LARMAN, 2007).
+
+# 2. Modelo de Domínio
+
+## 2.1. Versão 0.1
 
 ***
 

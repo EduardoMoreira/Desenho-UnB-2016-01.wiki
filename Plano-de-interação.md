@@ -34,21 +34,17 @@ Glossário|Lista de termos relevantes e suas definições. Visa minimizar esse p
 
 # 2. Plano
 Marco|Descrição|Documento relacionado
------|---------|----------------
+-----|---------|---------------------
 Busca e consolidação do Tema|Realizar escolha do tema através de reuniões informais com a equipe do projeto|[5W2H](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/5W2H)
-
-[Cronograma geral](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Cronograma)|Documento para auxiliar no planejamento e organização do projeto|
-
-[Organograma](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Organograma)|Abstração do tema|
-
+[Cronograma geral](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Cronograma)|Documento para auxiliar no planejamento e organização do projeto|---
+[Organograma](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Organograma)|Abstração do tema|---
 [Modelo de caso de uso](https://github.com/EduardoMoreira/Desenho-UnB-2016-
 01/wiki/Modelo%20de%20Caso%20de%20Uso)|Modelo da funcionalidade e ambiente do sistema|[Organograma](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Organograma)
-
-[Documento de Visão](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Documento%20de%20Vis%C3%A3o)|Fornecer uma visão geral da aplicação|[Modelo de caso de uso](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Modelo%20de%20Caso%20de%20Uso)
-
-[Regras de negócio](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Regras-de-Neg%C3%B3cio)|Ditam como um domínio ou negócio pode operar|
-
-[Modelo de domínio](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Modelo%20de%20Dom%C3%ADnio)|Modelo de visualização dos conceitos de domínio|
+[Documento de Visão](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Documento%20de%20Vis%C3%A3o)|Fornece uma visão geral da aplicação|[Modelo de caso de uso](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Modelo%20de%20Caso%20de%20Uso)
+[Regras de negócio](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Regras-de-Neg%C3%B3cio)|Ditam como um domínio ou negócio pode operar|---
+[Modelo de domínio](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Modelo%20de%20Dom%C3%ADnio)|Modelo de visualização dos conceitos de domínio|---
+[Especificação suplementar](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Especifica%C3%A7%C3%A3o%20Suplementar)|Requisitos que influenciam mas não criam funcionalidades por si próprios do sistema|---
+[Documento de Arquitetura](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Documento%20de%20Arquitetura)|Fornece uma visão geral da arquitetura do sistema|[Documento de Visão](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Documento%20de%20Vis%C3%A3o)[Especificação suplementar](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Especifica%C3%A7%C3%A3o%20Suplementar)
 
 
 

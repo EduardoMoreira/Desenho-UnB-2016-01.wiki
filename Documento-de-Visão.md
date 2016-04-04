@@ -1,4 +1,4 @@
-### **Versão 1.8**
+### **Versão 1.9**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
@@ -12,7 +12,7 @@ Data|Versão|Descrição|Autor
 31/03/2016|1.6|Revisão das seções 1.2, 2.2, 2.3, 3.1, 3.2, 3.4, 3.5|Ebenezer Andrade e Omar Junior
 01/04/2016|1.7|Elaboração da seção 4.1|Omar Junior
 02/04/2016|1.8|Elaboração da seção 4.2|Eduardo Moreira
-
+03/04/2016|1.9|Elaboração das seções 5, 6 e 7 e revisão do documento|Eduardo Moreira
 
 
 # 1. Introdução
@@ -43,7 +43,7 @@ A aplicação FarManager destina-se à gestão operacional e financeira de uma f
 
 ## 2.2. Descrição do Problema
 O problema de|Ineficiência na gestão da fazenda
-----|-------
+-------------|---------------------------------
 afeta|Fazendeiro e funcionários
 cujo impacto é|Baixa visibilidade das atividades rurais a serem executadas
 uma boa solução seria|Criar um formato para auxiliar na visualização de planejamento e gestão dos recursos da fazenda
@@ -69,7 +69,7 @@ Cliente|Proprietário do Produto|Apresentar as necessidades para a identificaç�
 
 ## 3.2. Resumo dos Usuários
 Nome|Descrição|Responsabilidades
-----|-------|--------
+----|---------|----------------
 Proprietário da Fazenda|Usuário final da aplicação|Preencher inventário, realizar análise financeira, criar planos estratégicos e acompanhar planejamento semanal
 Funcionário|Auxiliar no preenchimento do inventário, criar planos estratégicos e acompanhar planejamento semanal
 
@@ -100,12 +100,12 @@ Anônimo|Proprietário do produto|Cliente|Apresentar as necessidades e fornecer 
 ## 3.5. Perfis dos Usuários
 ### 3.5.1 Dono da Fazenda
 Representante|Descrição|Tipo|Responsabilidades|Envolvimento
---------------|---------|----|-----------------|------------
+-------------|---------|----|-----------------|------------
 Anônimo|Dono de uma Fazenda em Goiás|Possui experiência de 10 anos com criação de gados|Fornecer necessidades que a aplicação deve atender|Alto
 
 ### 3.5.2 Funcionários
 Representante|Descrição|Tipo|Responsabilidades|Envolvimento
---------------|---------|----|-----------------|------------
+-------------|---------|----|-----------------|------------
 Anônimo|Pessoas que trabalham na fazenda|Funcionários que exercem alguma função na fazenda|Auxiliar no preenchimento do inventário, criar planos estratégicos e acompanhar planejamento semanal|Alto
 
 ## 3.6 Principais Necessidades dos Usuários ou dos Envolvidos
@@ -124,14 +124,21 @@ Benefícios para o cliente|Recursos de suporte
 Manter o registro de seus bens (máquinas, animais, funcionários e terras)|Permite o cadastro facilitado de todo o inventário da fazenda
 Reduzir o esforço gasto com a logística de transporte do gado e aumentar produtividade de leite|Auxiliar no gerenciamento da locomoção do gado entre os currais e retirada do leite com avisos periódicos no sistema
 Auxiliar na tomada de decisões administrativas da fazenda|Geração de relatório com o detalhamento de receitas e despesas da fazenda
-Diminuir o tempo em que o gado fértil não é [inseminado](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Glossary-I)|Auxiliar no gerenciamento do tempo do período fértil do gado com avisos periódicos no sistema
+Diminuir o tempo em que o gado fértil não é [inseminado](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Glossary-I)|Auxiliar no gerenciamento do período fértil do gado com avisos periódicos no sistema
 
 # 5. Recursos do Produto
+**Cadastrar recursos:** Manter as informações sobre as máquinas, animais, funcionários e terras da fazenda
+**Exibir relatório do inventário:** Apresentar os dados detalhados sobre as máquinas, animais e terras da fazenda.
+**Gerenciar o período de inseminação do gado:** Calcular e notificar, a partir dos dados fornecidos sobre os gados, o período da realização de inseminação
+**Realizar o plano de manejo do gado:** Calcular e notificar, a partir dos dados fornecidos sobre os gados, o momento correto de manejo do gado entre os [pastos](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Glossary-P)
 
 # 6. Restrições
+A geração correta dos planos de manejo e inseminação do gado e de relatórios gerenciais dependem do cadastro atualizado dos dados da fazenda (despesas, receitas, máquinas, animais, funcionários e terras)
 
-# 7. Intervalos de Qualidade
-<Requisitos não funcionais>
+# 7. Outros Requisitos do Produto
+O FarmManager deve permitir o cadastro e visualização dos dados no sistema mesmo sem conexão à internet.
+A aplicação também deve fornecer uma interface gráfica de fácil acesso às principais funções, já que alguns dos usuários dos sistema (funcionários da fazenda) não possuem vasto domínio de algumas tecnologias.
+
 
 # 8. Referências Bibliográficas
 VELOSO, Rui F. PLANEJAMENTO E GERÊNCIA DE FAZENDA: PRINCÍPIOS BÁSICOS PARA AVALIAÇÃO DE SISTEMAS AGROSSILVIPASTORIS NOS CERRADOS. 1997. Disponível em: <https://seer.sct.embrapa.br/index.php/cct/article/download/8964/5076>. Acesso em: 21 mar. 2016.

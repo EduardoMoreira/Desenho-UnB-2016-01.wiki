@@ -1,4 +1,4 @@
-### **Versão 1.0**
+### **Versão 1.1**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
@@ -6,6 +6,7 @@ Data|Versão|Descrição|Autor
 01/04/2016|0.1|Criação do documento|Matheus Silva e Omar Junior
 02/04/2016|0.2|Revisão da seção 2|Omar Junior
 03/04/2016|1.0|Revisão da seção 1 e ajustes finais|Matheus Silva
+03/04/2016|1.1|Alteração da estrutura do documento e inclusão de alguns requisitos não especificados|Eduardo Moreira
 
 # 1. Introdução
 
@@ -40,49 +41,33 @@ FURPS+ - sigla para _Functionality_ (Funcionalidade), _Usability_ (Usabilidade),
 
 # 2. Usabilidade
 
-## 2.1. Requisito de Usabilidade 1
+1. O Sistema deverá mostrar sempre uma mensagem de resposta em tempo real após a execução de alguma ação, de forma a deixar o usuário ciente do que está acontecendo.
 
-O Sistema deverá mostrar sempre uma mensagem de resposta em tempo real após a execução de alguma ação, de forma a deixar o usuário ciente do que está acontecendo.
+2. O usuário deverá realizar ações complexas no sistema, como a geração de planos, com menos de 5 passos.
 
-## 2.2. Requisito de Usabilidade 2
-
-O usuário deverá realizar ações complexas no sistema com menos de 5 passos.
+3. O usuário deverá realizar ações básicas no sistema, como o cadastro de recursos, com menos de 3 passos.
 
 # 3. Confiabilidade
 
-## 3.1. Requisito de Confiabilidade 1
+1. O sistema deverá estar disponível 24 horas por dia.
 
-O sistema deverá estar disponível 24 horas por dia.
-
-## 3.2. Requisito de Confiabilidade 2
-
-O sistema deverá se recuperar de erros, retornando ao processo em execução anterior ao erro.
+2. O sistema deverá se recuperar de erros, retornando ao processo em execução anterior ao erro.
 
 # 4. Desempenho
 
-## 4.1. Requisito de Desempenho 1
+1. O sistema deverá retornar os resultados das pesquisas do usuário em no máximo 3 segundos.
 
-O sistema deverá retornar os resultados das pesquisas do usuário em no máximo 3 segundos.
+2. O sistema não deve depender de conexão à internet para manipulação dos dados cadastrados.
 
 # 5. Suportabilidade
 
-## 5.1. Requisito de Suportabilidade 1
+1. O sistema deverá seguir o padrão de codificação definidos no Artefato [Folha de Estilo](Folha de Estilo).
 
-O sistema deverá seguir o padrão de codificação definidos no Artefato [Folha de Estilo](Folha de Estilo).
-
-## 5.2. Requisito de Suportabilidade 2
-
-A linguagem de programação deverá ser multiplataforma.
+2. A linguagem de programação deverá ser multiplataforma.
 
 # 6. Restrições de Design
 
-## 6.1. Restrição de Design 1
+1. O sistema deverá ser desenvolvido em JAVA, versão X.
 
-O sistema deverá ser desenvolvido em JAVA, versão X.
-
-## 6.2. Restrição de Design 2
-
-O sistema será desenvolvido sob o paradigma orientado a objetos.
-
-
+2. O sistema será desenvolvido sob o paradigma orientado a objetos.
 

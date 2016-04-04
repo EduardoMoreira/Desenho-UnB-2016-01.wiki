@@ -30,7 +30,7 @@
 
 [Documento de Arquitetura](Documento de Arquitetura)
 
-[Diagrama de Classe](Diagrama de Classe)
+[Diagrama de Classes](Diagrama de Classes)
 
 [Folha de Estilo](Folha de Estilo)
 

@@ -14,7 +14,7 @@ Documento que utiliza de uma forma pré e pós-condição para descrever modific
 ## CO01
 **Nome da Operação:** InserirAnimal()
 
-**Referência Cruzada:** [UC01 - Cadastrar animais](UC01 - Cadastrar animais)
+**Referência Cruzada:** [UC01 - Manter animais](UC01 - Manter animais)
 
 **Pré-condições:** O funcionário ou fazendeiro está devidamente autenticado no sistema.
 

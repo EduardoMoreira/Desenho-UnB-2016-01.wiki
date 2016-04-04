@@ -1,15 +1,17 @@
-### **Versão 0.6**
+### **Versão 1.8**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-21/03/2016|0.1|Criação do documento|Matheus Silva e Eduardo Moreira
-25/03/2016|0.2|Elaboração da seção 3.1 e 3.2|Eduardo Moreira
-27/03/2016|0.3|Elaboração da seção 3.3|Omar Junior
-27/03/2016|0.4|Elaboração da seção 3.4 e 3.5|Eduardo Moreira
-28/03/2016|0.5|Elaboração da seção 3.6|Eduardo Moreira
-31/03/2016|0.6|Revisão das seções 1.2, 2.2, 2.3, 3.1, 3.2, 3.4, 3.5|Ebenezer Andrade e Omar Junior
-01/04/2016|0.7|Elaboração da seção 4.1|Omar Junior
+21/03/2016|1.0|Criação do documento|Matheus Silva e Eduardo Moreira
+23/03/2016|1.1|Elaboração da seção 3.1|Eduardo Moreira
+25/03/2016|1.2|Elaboração da seção 3.2|Eduardo Moreira
+27/03/2016|1.3|Elaboração da seção 3.3|Omar Junior
+27/03/2016|1.4|Elaboração da seção 3.4 e 3.5|Eduardo Moreira
+28/03/2016|1.5|Elaboração da seção 3.6|Eduardo Moreira
+31/03/2016|1.6|Revisão das seções 1.2, 2.2, 2.3, 3.1, 3.2, 3.4, 3.5|Ebenezer Andrade e Omar Junior
+01/04/2016|1.7|Elaboração da seção 4.1|Omar Junior
+02/04/2016|1.8|Elaboração da seção 4.2|Eduardo Moreira
 
 
 
@@ -113,14 +115,16 @@ Controlar os gastos da fazenda|Dados são registrados, esporadicamente, em plani
 Registrar e armazenar os dados sobre os animais da fazenda|Não existe|Permitir o cadastro dos gados e seus dados detalhados
 Obter dados sobre a produtividade da fazenda|Realizado de maneira subjetiva|Criação de relatórios que facilitem a visualização da produtividade nas diferentes áreas da fazenda
 
----
----
----
-
 # 4. Visão Geral do Produto
 ## 4.1. Perspectiva do Produto
-O sistema irá auxiliar no controle, gestão e visibilidade do processo e planejamento de recursos de uma fazenda agropecuária.
+O produto desenvolvido irá auxiliar no controle, gestão e visibilidade do processo e planejamento de recursos da fazenda.
 ## 4.2. Resumo dos Recursos
+Benefícios para o cliente|Recursos de suporte
+-------------------------|-------------------
+Manter o registro de seus bens (máquinas, animais, funcionários e terras)|Permite o cadastro facilitado de todo o inventário da fazenda
+Reduzir o esforço gasto com a logística de transporte do gado e aumentar produtividade de leite|Auxiliar no gerenciamento da locomoção do gado entre os currais e retirada do leite com avisos periódicos no sistema
+Auxiliar na tomada de decisões administrativas da fazenda|Geração de relatório com o detalhamento de receitas e despesas da fazenda
+Diminuir o tempo em que o gado fértil não é [inseminado](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Glossary-I)|Auxiliar no gerenciamento do tempo do período fértil do gado com avisos periódicos no sistema
 
 # 5. Recursos do Produto
 

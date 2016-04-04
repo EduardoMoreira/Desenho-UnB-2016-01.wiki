@@ -1,9 +1,10 @@
-### **Versão 1.0**
+### **Versão 1.1**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 03/04/2016|1.0|Criação do documento e do primeiro diagrama de classes|Eduardo Moreira
+03/04/2016|1.1|Segunda versão do diagrama de classes|Eduardo Moreira
 
 
 # 1. Definição
@@ -17,3 +18,6 @@ Um diagrama de classes é uma representação da estrutura e relações das clas
 ![](http://oi63.tinypic.com/jg19o4.jpg)
 
 ***
+
+## Versão 1.q
+![](http://oi66.tinypic.com/29gobj7.jpg)

@@ -26,6 +26,8 @@
 
 [Documento de Arquitetura](Documento de Arquitetura)
 
+[Diagrama de Classe](Diagrama de Classe)
+
 [Folha de Estilo](Folha de Estilo)
 
 ### Gerência de Projeto

@@ -36,6 +36,7 @@ Glossário|Lista de termos relevantes e suas definições. Visa minimizar esse p
 **Critérios de Avaliação** – Esta seção apresenta quais os critérios utilizados para determinar a conclusão parcial ou total da iteração.
 
 # 2. Plano
+## Iteração 1
 Marco|Descrição|Recursos|Documento relacionado
 -----|---------|--------|---------------------
 Busca e consolidação do Tema|Realizar escolha do tema através de reuniões informais com a equipe do projeto|Ebenézer Andrade, Eduardo Moreira, Matheus Silva e Omar Junior|[5W2H](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/5W2H)
@@ -56,8 +57,6 @@ Para esta iteração foram priorizados dois casos de uso:
 * UC02 - Cadastrar terras
 
 Essa priorização pode ser vista na versão 1.1 do [Modelo de casos de uso](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Modelo%20de%20Caso%20de%20Uso) onde vê-se esses dois casos de uso destacados com cor diferente dos demais.
-
-[Liste os casos de uso e cenários que estão sendo desenvolvidos para essa iteração.]
 
 # 4. Critérios de Avaliação
 [Funcionalidade, desempenho, capacidade, medidas de qualidade, objetivos de qualidade etc.]

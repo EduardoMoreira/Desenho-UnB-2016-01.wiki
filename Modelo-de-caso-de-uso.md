@@ -3,7 +3,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-03/04/2016|0.1|Criação do documento|Ebenezer Andrade
+03/04/2016|0.1|Criação do documento e do primeiro modelo de caso de uso|Ebenezer Andrade
 03/04/2016|0.2|Elaboração da seção 1|Omar Junior
 03/04/2016|0.3|Refinamento do diagrama de caso de uso|Ebenezer Andrade e Omar Junior
 

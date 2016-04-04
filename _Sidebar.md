@@ -20,6 +20,8 @@
 
 [Modelo de caso de uso](Modelo de Caso de Uso)
 
+[Contrato de Operações](Contrato de Operações)
+
 > #### Especificação de casos de uso
 > [UC01 - Cadastrar animais](UC01 - Cadastrar animais)
 > [UC02 - Cadastrar terras](UC01 - Cadastrar terras)

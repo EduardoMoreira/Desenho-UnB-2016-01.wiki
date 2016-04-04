@@ -47,6 +47,7 @@ Busca e consolidação do Tema|Realizar escolha do tema através de reuniões in
 [Especificação suplementar](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Especifica%C3%A7%C3%A3o%20Suplementar)|Requisitos que influenciam mas não criam funcionalidades por si próprios do sistema|Matheus Silva e Omar Junior|---
 [Documento de Arquitetura](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Documento%20de%20Arquitetura)|Fornece uma visão geral da arquitetura do sistema|Omar Junior|[Documento de Visão](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Documento%20de%20Vis%C3%A3o)[Especificação suplementar](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Especifica%C3%A7%C3%A3o%20Suplementar)
 [Glossário](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Gloss%C3%A1rio)|Lista de termos relevantes e suas definições|Omar Junior|---
+[Folha de Estilo](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Folha%20de%20Estilo)|Padrão de codificação do projeto|Matheus Silva|---
 
 # 3. Casos de Uso
 [Liste os casos de uso e cenários que estão sendo desenvolvidos para essa iteração.]

@@ -23,8 +23,8 @@
 [Contrato de Operações](Contrato de Operações)
 
 > #### Especificação de casos de uso
-> [UC01 - Cadastrar animais](UC01 - Cadastrar animais)
-> [UC02 - Cadastrar terras](UC01 - Cadastrar terras)
+> [UC01 - Manter animais](UC01 - Manter animais)
+> [UC02 - Manter terras](UC01 - Manter terras)
 
 [Especificação Suplementar](Especificação Suplementar)
 

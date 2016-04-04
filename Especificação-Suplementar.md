@@ -25,6 +25,19 @@ SGBD - sigla para Sistema Gerenciador de Banco de Dados: Conjunto de programas r
 
 FURPS+ - sigla para _Functionality_ (Funcionalidade), _Usability_ (Usabilidade), _Reliability_ (Confiabilidade), _Performance_ (Desempenho), _Supportability_ (Suportabilidade): É um modelo para a classificação de requisitos.
 
+## 1.4. Visão Geral
+####Este documento está organizado em seções, que estão dispostas da seguinte maneira (Ocultando-se a presente seção):
+
+**Usabilidade** – Nesta seção estão descritos os requisitos não-funcionais categorizados como sendo de usabilidade.
+
+**Confiabilidade** – Nesta seção estão descritos os requisitos não-funcionais categorizados como sendo de confiabilidade.
+
+**Desempenho** – Nesta seção estão descritos os requisitos não-funcionais categorizados como sendo de desempenho.
+
+**Suportabilidade** – Nesta seção estão descritos os requisitos não-funcionais categorizados como sendo de suportabilidade.
+
+**Restrições de Design** – Nesta seção estão descritas as restrições de design referentes ao sistema FarManager.
+
 # 2. Usabilidade
 
 ## 2.1. Requisito de Usabilidade 1
@@ -62,4 +75,14 @@ O sistema deverá seguir o padrão de codificação definidos no Artefato [Folha
 A linguagem de programação deverá ser multiplataforma.
 
 # 6. Restrições de Design
+
+## 6.1. Restrição de Design 1
+
+O sistema deverá ser desenvolvido em JAVA, versão X.
+
+## 6.2. Restrição de Design 2
+
+O sistema será desenvolvido sob o paradigma orientado a objetos.
+
+
 

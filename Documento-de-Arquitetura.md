@@ -1,10 +1,11 @@
-### **Versão 0.1**
+### **Versão 1.2**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-01/04/2016|0.1|Criação do documento|Omar Junior
-03/04/2016|0.2|Elaboração da seção 4.1|Omar Junior
+01/04/2016|1.0|Criação do documento|Omar Junior
+03/04/2016|1.1|Elaboração da seção 4.1|Omar Junior
+03/04/2016|1.2|Inclusão do Diagrama de Classes|Eduardo Moreira
 
 
 # 1. Introdução 
@@ -111,3 +112,5 @@ No sub-pacote Servelet estão os arquivos responsáveis por estender as funciona
 A Controller é composta por: DAO e classes de Modelo
 
 O sub-pacote DAO( Data Access Object) contém os arquivos que irão realizar todas as funcionalidades de banco de dados, tais como obter as conexões, mapear objetos Java para tipos de dados SQL ou executar comandos SQL. Os arquivos da DAO se comunicam com as classe Model persistindo seu estado na Base de dados.
+
+[Diagrama de Classes](Diagrama de Classes)

@@ -1,7 +1,8 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-31/03/2016|0.1|Criação do documento e criação da primeira versão do modelo de domínio|Ebenezer Andrade e Omar Junior
+31/03/2016|1.0|Criação do documento e criação da primeira versão do modelo de domínio|Ebenezer Andrade e Omar Junior
+04/04/2016|1.1|Descrição do modelo|Eduardo Moreira
 
 # 1. Definição
 
@@ -9,7 +10,9 @@ O modelo de domínio é uma visualização dos conceitos de domínio, sendo simi
 
 # 2. Modelo de Domínio
 
-## 2.1. Versão 0.1
+## 2.1. Versão 1.0
+
+O entendimento do modelo de domínio foi obtido após reuniões presenciais com o cliente, que forneceu uma visão da dinâmica da fazenda e o relacionamento das entidades envolvidas.
 
 ***
 

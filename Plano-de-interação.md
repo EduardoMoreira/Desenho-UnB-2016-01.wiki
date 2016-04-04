@@ -50,6 +50,7 @@ Busca e consolidação do Tema|Realizar escolha do tema através de reuniões in
 [Documento de Arquitetura](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Documento%20de%20Arquitetura)|Fornece uma visão geral da arquitetura do sistema|Eduardo Moreira e Omar Junior|[Documento de Visão](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Documento%20de%20Vis%C3%A3o)[Especificação suplementar](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Especifica%C3%A7%C3%A3o%20Suplementar)
 [Glossário](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Gloss%C3%A1rio)|Lista de termos relevantes e suas definições|Eduardo Moreira e Omar Junior|---
 [Folha de Estilo](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Folha%20de%20Estilo)|Padrão de codificação do projeto|Matheus Silva e Eduardo Moreira|---
+[Contrato de Operações](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Contrato-de-Opera%C3%A7%C3%B5es)|Documento que utiliza de uma forma pré e pós-condição para descrever modificações detalhadas em objetos em um modelo de domínio, como resultado de uma operação do sistema|Matheus Silva|---
 
 # 3. Casos de Uso
 Para esta iteração foram priorizados dois casos de uso:

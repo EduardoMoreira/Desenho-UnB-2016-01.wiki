@@ -20,6 +20,8 @@
 
 [Modelo de caso de uso](Modelo de Caso de Uso)
 
+> [Especificação de caso de uso](Modelo de Caso de Uso)
+
 [Especificação Suplementar](Especificação Suplementar)
 
 ### Design

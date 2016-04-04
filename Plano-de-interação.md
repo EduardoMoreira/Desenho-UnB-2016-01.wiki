@@ -59,4 +59,6 @@ Para esta iteração foram priorizados dois casos de uso:
 Essa priorização pode ser vista na versão 1.1 do [Modelo de casos de uso](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Modelo%20de%20Caso%20de%20Uso) onde vê-se esses dois casos de uso destacados com cor diferente dos demais.
 
 # 4. Critérios de Avaliação
-[Funcionalidade, desempenho, capacidade, medidas de qualidade, objetivos de qualidade etc.]
+Os seguintes critérios devem ser totalmente atingidos para que a iteração tenha atingido plenamente seus objetivos:
+* Produto já em funcionamento com já algumas características básicas de inserção e exclusão de um animal;
+* Apresentação de telas navegáveis e de fácil entendimento para o cliente.

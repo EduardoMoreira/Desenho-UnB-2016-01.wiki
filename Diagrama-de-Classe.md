@@ -14,6 +14,6 @@ um diagrama de classes é uma representação da estrutura e relações das clas
 
 ***
 
-![](http://tinypic.com/r/jg19o4/9)
+![](http://oi63.tinypic.com/jg19o4.jpg)
 
 ***

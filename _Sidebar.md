@@ -21,8 +21,9 @@
 [Modelo de caso de uso](Modelo de Caso de Uso)
 
 > #### Especificação de casos de uso
-> **[UC01 - Cadastrar animais]**(UC01 - Cadastrar animais)
-> [UC02 - Cadastrar terras](UC01 - Cadastrar terras)
+> [**UC01** - Cadastrar animais](UC01 - Cadastrar animais)
+
+> [**UC02** - Cadastrar terras](UC01 - Cadastrar terras)
 
 [Especificação Suplementar](Especificação Suplementar)
 

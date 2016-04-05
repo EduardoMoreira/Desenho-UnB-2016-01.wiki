@@ -45,4 +45,4 @@
 
 > #### Planos de iteração
 
-> [Iteração 1](Iteração 1)
+> [Plano de iteração 1](Plano de iteração 1)

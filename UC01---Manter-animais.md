@@ -34,29 +34,29 @@ Nesta página haverão as seguintes opções:
 
 #### Fluxos alternativos:
 
-    * **[FA01] Visualizar listagem de animais**
+* **[FA01] Visualizar listagem de animais**
 
-      1. O funcionário seleciona a opção: Visualizar listagem de animais.
-      2. O sistema exibe uma lista com todos os animais cadastrados até o momento.
-      3. O funcionário, ao clicar em um animal, poderá alterar ou excluir esse animal. [FA02][FA03]
-      4. O caso de uso é encerrado.
+  1. O funcionário seleciona a opção: Visualizar listagem de animais.
+  2. O sistema exibe uma lista com todos os animais cadastrados até o momento.
+  3. O funcionário, ao clicar em um animal, poderá alterar ou excluir esse animal. [FA02][FA03]
+  4. O caso de uso é encerrado.
     
-    * **[FA02] Alterar animal**
+* **[FA02] Alterar animal**
   
-      1. O funcionário seleciona a opção: Alterar um animal.
-      2. O sistema exibe uma lista com todos os animais disponíveis.
-      3. O funcionário seleciona o animal que deseja alterar.
-      4. O sistema exibe o formulário do animal preenchido.
-      5. O funcionário realiza as alterações desejadas e solicita a confirmação da(s) alteração(oẽs).
-      6. O sistema apresenta uma mensagem de confirmação da alteração.
-      7. O caso de uso é encerrado.
+  1. O funcionário seleciona a opção: Alterar um animal.
+  2. O sistema exibe uma lista com todos os animais disponíveis.
+  3. O funcionário seleciona o animal que deseja alterar.
+  4. O sistema exibe o formulário do animal preenchido.
+  5. O funcionário realiza as alterações desejadas e solicita a confirmação da(s) alteração(oẽs).
+  6. O sistema apresenta uma mensagem de confirmação da alteração.
+  7. O caso de uso é encerrado.
 
-    * **[FA03] Excluir animal**
+* **[FA03] Excluir animal**
 
-      1. O funcionário seleciona a opção: Excluir um animal.
-      2. O sistema exibe uma lista com todos os animais disponíveis.
-      3. O funcionário seleciona o animal que deseja excluir.
-      4. O sistema solicita confirmação para a exclusão.
-      5. O funcionário confirma a solicitação da exclusão.
-      6. O sistema exibe uma mensagem confirmando a exclusão do animal.
-      7. O caso de uso é encerrado.
+  1. O funcionário seleciona a opção: Excluir um animal.
+  2. O sistema exibe uma lista com todos os animais disponíveis.
+  3. O funcionário seleciona o animal que deseja excluir.
+  4. O sistema solicita confirmação para a exclusão.
+  5. O funcionário confirma a solicitação da exclusão.
+  6. O sistema exibe uma mensagem confirmando a exclusão do animal.
+  7. O caso de uso é encerrado.

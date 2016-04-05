@@ -63,7 +63,7 @@ Os requisitos não funcionais estão documentados na [Especificação Suplementa
 
 ## 3.1. Visão dos Casos de Uso
 
-![Use Case Diagram](http://i.imgur.com/mrZAfXf.png)
+[Modelo de caso de uso](Modelo de caso de uso)
 
 O sistema é composto pelos casos de uso apresentados na imagem a cima, cada qual refletindo em uma funcionalidade ao sistema abaixo estão os links para entender de forma detalhada o comportamento de cada caso de uso. 
 

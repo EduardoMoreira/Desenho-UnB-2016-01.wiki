@@ -35,6 +35,8 @@
 
 [Diagrama de Classes](Diagrama de Classes)
 
+[Diagrama de Sequência do Sistema](Diagrama de Sequência do Sistema)
+
 [Folha de Estilo](Folha de Estilo)
 
 ### Gerência de Projeto

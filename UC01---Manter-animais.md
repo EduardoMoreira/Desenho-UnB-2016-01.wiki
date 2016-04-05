@@ -1,14 +1,15 @@
-### **Versão 1.9**
+### **Versão 0.2**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 04/04/2016|0.1|Criação do documento|Omar Junior
+04/04/2016|0.2|Revisão|Ebenezer Andrade
 
-## UC01 - MANTER PRODUTO
+## UC01 - MANTER ANIMAL
 
 #### Descrição:
-Esse caso de uso é destinado ao funcionário da aplicação que poderá desfrutar de cadastrar, alterar, visualizar e excluir animais.
+Esse caso de uso é destinado ao funcionário que ao utilizar a aplicação poderá desfrutar de cadastrar, alterar, visualizar e excluir animais.
 
 #### Ator principal
 Funcionário

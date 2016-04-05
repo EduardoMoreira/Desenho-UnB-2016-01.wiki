@@ -67,7 +67,7 @@ FURPS+ - sigla para _Functionality_ (Funcionalidade), _Usability_ (Usabilidade),
 
 # 6. Restrições de Design
 
-1. O sistema deverá ser desenvolvido em JAVA, versão X.
+1. O sistema deverá ser desenvolvido em JAVA, versão 1.8.0_77
 
 2. O sistema será desenvolvido sob o paradigma orientado a objetos.
 

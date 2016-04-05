@@ -1,11 +1,12 @@
-### **Versão 0.3**
+### **Versão 0.4**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 03/04/2016|0.1|Criação do documento e do primeiro modelo de caso de uso|Ebenezer Andrade
 03/04/2016|0.2|Elaboração da seção 1|Omar Junior
-03/04/2016|0.3|Refinamento do diagrama de caso de uso|Ebenezer Andrade e Omar Junior
+03/04/2016|0.3|Refinamento do diagrama de caso de uso inicial|Ebenezer Andrade e Omar Junior
+04/04/2016|0.4|Correção no diagrama de caso de uso 1.1|Ebenezer Andrade e Omar Junior
 
 
 # 1. Definição

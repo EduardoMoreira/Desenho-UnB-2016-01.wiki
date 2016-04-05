@@ -1,6 +1,6 @@
 ### Animal 
 
-![Animal](http://tinypic.com/r/2ymf861/9)
+![Animal](http://i66.tinypic.com/2ymf861.jpg)
 
 ### Terra 
 

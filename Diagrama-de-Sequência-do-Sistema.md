@@ -4,5 +4,5 @@
 
 ### Terra 
 
-![Terra](http://i68.tinypic.com/o6iotg.png)
+![Terra](http://i68.tinypic.com/2a6qz2u.png)
 

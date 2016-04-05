@@ -7,8 +7,6 @@
 
 [Regras de Negócio](Regras-de-Negócio)
 
-[Caso de negócio](Caso de Negócio)
-
 [Modelo de domínio](Modelo de Domínio)
 ### Requisitos
 

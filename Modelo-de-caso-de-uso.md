@@ -16,6 +16,8 @@ Casos de uso são requisitos funcionais ou comportamentais que indicam o que o s
 ## Versão 1.1
 
 ***
+_A estrutura da wiki não permite a visualização dos diagramas com qualidade, neste caso é recomendado abrir a imagem separadamente em uma nova guia ou fazer o download da mesma_
+***
 
 ![](http://i64.tinypic.com/2ykyr09.png)
 

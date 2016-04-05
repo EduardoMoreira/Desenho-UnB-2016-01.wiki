@@ -2,7 +2,7 @@
 
 ### [Glossário](Glossário)
 
-[E](Glossary-E) - [G](Glossary-G) - [I](Glossary-I) - [P](Glossary-P) - [T](Glossary-T)
+[E](Letra-E) - [G](Letra-G) - [I](Letra-I) - [P](Letra-P) - [T](Letra-T)
 ### Modelagem do negócio
 
 [Regras de Negócio](Regras-de-Negócio)

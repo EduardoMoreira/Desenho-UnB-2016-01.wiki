@@ -65,52 +65,20 @@ Os requisitos não funcionais estão documentados na [Especificação Suplementa
 
 [Modelo de caso de uso](Modelo de caso de uso)
 
-O sistema é composto pelos casos de uso apresentados na imagem a cima, cada qual refletindo em uma funcionalidade ao sistema abaixo estão os links para entender de forma detalhada o comportamento de cada caso de uso. 
-
-<LINK COMPARTILHAR PRODUTO>
-<LINK VISUALIZAR CATALOGO DE PRODUTOS>
-<LINK SIMULAR CUSTO>
-<LINK REGISTRAR COMENTÁRIO>
-<LINK SOLICITAR VISITA DE MANUTENÇÃO>
-<LINK DISPONIBILIZAR COMENTÁRIO DO CLIENTE> 
-<LINK SOLICITAR VISITA TÉCNICA>
-<LINK MANTER CATÁLOGO DE PRODUTOS>
 
 # 4. Visão lógica
 
-Nesta seção estão representados os subsistemas e pacotes que constituem o modelo de design do FarManager, e também, sua decomposição em termos de camadas e hierarquia de pacotes.
 
 ## 4.1. Visão Geral
 
-![](http://imgur.com/1xJO8BN.png)
-
-A Figura acima ilustra o modelo de design arquitetural da aplicação FarManager. A estruturação dos pacotes se dá a partir do padrão MVC (Model-View-Controller), já apresentado nas seções anteriores, sendo View, Controller e Model pacotes de nível superior, dispostos hierarquicamente, que servem como “pilares” arquiteturais.
-O funcionamento da aplicação se dará da seguinte forma: O cliente irá interagir com a camada View, que por sua vez enviará uma requisição para uma Controller específica que manipulará dados (advindos da Base de dados) de um objeto da camada Model, processando-os e retornando para a View o resultado da operação requisitada pelo cliente.
 
 ## 4.2. Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
-![](http://imgur.com/wK93PoB.png)
-
-Nesta seção são descritos os sub-pacotes e classes que compõem os pacotes de nível superior ilustrados na Figura{id_figura} acima.
 
 ### 4.2.1. View
-A View é composta por três sub-pacotes: JSP, CSS e JavaScript.
 
-O sub-pacote JSP(JavaServer Pages) é responsável por manter as páginas web baseadas em HTML e XML, separando estes documentos do código Java.
-
-No sub-pacote CSS(Cascading Style Sheets) estão dispostos os arquivos responsáveis por definir a apresentação da páginas web presentes no JSP, funcionando como uma folha de estilo.
-
-
-Já no JavaScript estão dispotos os scripts que são executados do lado do cliente(client-side) pelos navegadores web e que alterão o conteúdo do documento exibido dinamicamente. 
 
 ### 4.2.2. Controller
-A Controller é composta por: Servelet.
 
-No sub-pacote Servelet estão os arquivos responsáveis por estender as funcionalidades de um servidor. Os arquivos Servelet recebem as requisições do cliente e os redirecionam para uma classe Controller, que por sua vez processa as informações e as repassa novamente ao cliente por meio da View.
 
 ### 4.2.3. Model
-A Controller é composta por: DAO e classes de Modelo
-
-O sub-pacote DAO( Data Access Object) contém os arquivos que irão realizar todas as funcionalidades de banco de dados, tais como obter as conexões, mapear objetos Java para tipos de dados SQL ou executar comandos SQL. Os arquivos da DAO se comunicam com as classe Model persistindo seu estado na Base de dados.
-
-[Diagrama de Classes](Diagrama de Classes)

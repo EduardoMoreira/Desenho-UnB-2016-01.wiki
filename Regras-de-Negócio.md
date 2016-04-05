@@ -10,6 +10,6 @@ Data|Versão|Descrição|Autor
 
 |*Identificador*|*Regra*     |*Mutabilidade*|*Fonte*| 
 | ------------| ------------- |:------:| -----: |
-|01|Para preenchimento dos campos sobre as terras do imóvel é recomendado que os dados estejam de acordo com a Declaração do Imposto sobre a Propriedade Territorial Rural - ITR|Baixa. Tamanho da propriedade não altera a curto prazo|ITR|
+|01|Para preenchimento dos campos sobre as terras do imóvel é recomendado que os dados estejam de acordo com a Declaração do Imposto sobre a Propriedade Territorial Rural - ITR|Baixa. Tamanho da propriedade não altera a curto prazo|[Receita Federal](http://idg.receita.fazenda.gov.br/orientacao/tributaria/certidoes-e-situacao-fiscal/consultar-pendencias-1/pesquisa-de-situacao-fiscal-e-cadastral-nas-unidades-de-atendimento)|
 |02|Necessário ao menos um formulário de inventário (inventário de terras, equipamentos rural, inventário de animais, inventário de estoque) deve  estar preenchido para gerar relatório de inventário|alta. Quantidade de animais, maquinas e o controle do estoque pode sofrer alterações em curto prazo|
 |03| Para registro das datas das vacinas é obrigatório o preenchimento de apenas um campo de data.|Baixa|[Ministério da Agricultura](http://www.agricultura.gov.br/animal/sanidade-animal/calendario-de-vacinacao)

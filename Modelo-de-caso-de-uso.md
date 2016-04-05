@@ -22,6 +22,6 @@ Casos de uso são requisitos funcionais ou comportamentais que indicam o que o s
 
 ## Versão 1.1
 
-![](http://i66.tinypic.com/2eds9kk.png)
+![](http://i64.tinypic.com/2ykyr09.png)
 
 ***

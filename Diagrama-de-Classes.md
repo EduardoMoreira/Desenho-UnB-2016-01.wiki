@@ -10,6 +10,7 @@ Data|Versão|Descrição|Autor
 
 # 1. Definição
 Um diagrama de classes é uma representação da estrutura e relações das classes que servem de modelo para objetos.
+Os Diagramas de Classes são continuamente evoluídos ao longo das iterações, contemplando os Casos de Uso priorizados para as iterações correspondentes.
 
 # 2. Diagrama de Classes
 ## Versão 1.2

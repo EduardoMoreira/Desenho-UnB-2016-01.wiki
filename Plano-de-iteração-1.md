@@ -7,7 +7,6 @@ Data|Versão|Descrição|Autor
 03/04/2016|1.1|Revisão do documento|Eduardo Moreira
 
 # 1. Introdução
-[A introdução do Plano de Iteração deve fornecer uma visão geral de todo o documento. Ela deve incluir a finalidade, o escopo, as definições, os acrônimos, as abreviações, as referências e a visão geral deste Plano de Iteração.]
 
 ## 1.1. Finalidade
 Este documento tem a finalidade de auxiliar no planejamento de tarefas e atividades a serem realizadas na iteração 0 deste projeto.

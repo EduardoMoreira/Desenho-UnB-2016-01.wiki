@@ -13,7 +13,7 @@ Data|Versão|Descrição|Autor
 Casos de uso são requisitos funcionais ou comportamentais que indicam o que o sistema fará. Um modelo de casos de uso é o conjunto de todos os casos de uso, ou seja, um modelo da funcionalidade e ambiente do sistema. Nele são representados os atores e os casos de uso e seus relacionamentos (LARMAN, 2007).
 
 # 2. Diagrama de Caso de Uso
-## Versão 1.1
+## Versão 0.5
 
 ***
 _A estrutura da wiki não permite a visualização dos diagramas com qualidade, neste caso é recomendado abrir a imagem separadamente em uma nova guia ou fazer o download da mesma_
@@ -23,7 +23,7 @@ _A estrutura da wiki não permite a visualização dos diagramas com qualidade, 
 
 ***
 
-## Versão 1.0
+## Versão 0.1
 
 ![](http://i65.tinypic.com/f0b344.png)
 

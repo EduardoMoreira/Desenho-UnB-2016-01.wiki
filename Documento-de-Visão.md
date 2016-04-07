@@ -50,7 +50,7 @@ uma boa solução seria|Criar um formato para auxiliar na visualização de plan
 
 ## 2.3. Sentença de Posição do Produto
 
-Para|Fazenda {nome_da_fazenda}
+Para|Fazenda Mato Dentro
 ----|---
 Que|Necessita de um sistema de registro e gestão de seus recursos
 O|FarManager

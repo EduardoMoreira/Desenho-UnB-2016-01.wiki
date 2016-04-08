@@ -55,7 +55,7 @@ Busca e consolidação do Tema|Realizar escolha do tema através de reuniões in
 Para esta iteração foram priorizados dois casos de uso:
 * UC01 - Manter animais
 
-Essa priorização pode ser vista na versão 1.1 do [Modelo de casos de uso](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Modelo%20de%20Caso%20de%20Uso) onde vê-se esses dois casos de uso destacados com cor diferente dos demais.
+Essa priorização pode ser vista na versão 0.5 do [Modelo de casos de uso](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Modelo%20de%20Caso%20de%20Uso) onde vê-se esses dois casos de uso destacados com cor diferente dos demais.
 
 # 4. Critérios de Avaliação
 Os seguintes critérios devem ser totalmente atingidos para que a iteração tenha atingido plenamente seus objetivos:

@@ -1,4 +1,4 @@
-### **Versão 1.2**
+### **Versão 1.3**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 01/04/2016|1.0|Criação do documento|Omar Junior
 03/04/2016|1.1|Elaboração da seção 4.1|Omar Junior
 03/04/2016|1.2|Inclusão do Diagrama de Classes|Eduardo Moreira
-
+03/04/2016|1.2|Adaptação ASP.NET|Eduardo Moreira
 
 # 1. Introdução 
 
@@ -41,19 +41,15 @@ Este documento descreve os limites da arquitetura do sistema FarManager, que ser
 
 ## 2.1. Representação da Arquitetura
 
-O sistema será desenvolvido de acordo com as camadas básicas para o desenvolvimento de aplicações desktop em java, seguindo o **Padrão MVC** - **Model**, **View** e **Controller**, onde pode ser modelada e implementada da seguinte forma.
+O padrão de arquitetura utilizado neste projeto foi o **MVC** - **Model**, **View** e **Controller**. Este modelo divide o sistema em diferentes camadas sobrepostas, de forma que o usuário só terá interação com a camada View.
 
-* **View** - Representa a camada mais próxima do cliente que roda através da própria aplicação desktop. É através dela que o usuário poderá interagir e fazer as requisições no sistema.
+* **Model** - Esta camada representa os dados abstraídos do problema e possibilita o acesso a eles: leitura, escrita e validação, assim como pode implementar alguma regra de negócio.
 
-* **Model** - Representa a camada de negócios da aplicação, nesta camada ficam as classes de negócios. 
+* **View** - Camada responsável por exibir as informações, uma interface gráfica de interação com usuário, na qual não tem acesso aos códigos fontes da aplicação.
 
-* **Controller** - Representa a camada onde será executado todos os cálculos e operações lógicas.
+* **Controller** - Camada intermediária responsável por controlar o fluxo de informações entre as demais camadas. Ela controla a lógica em torno do Model, processa as requisições e transmite as respostas que foi processado para a camada View.
 
----
----
----
-
-A imagem a seguir apresenta como cada camada se comunica.
+A imagem a seguir apresenta como cada camada se comunica:
 
 ![Arquitetura MVC](http://i.imgur.com/bobxReu.png)
 
@@ -61,24 +57,33 @@ A imagem a seguir apresenta como cada camada se comunica.
 
 Os requisitos não funcionais estão documentados na [Especificação Suplementar](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Especifica%C3%A7%C3%A3o%20Suplementar) eles definem os limites do sistema que afetam de forma direta a arquitetura do sistema.
 
-## 3.1. Visão dos Casos de Uso
+# 4. Visão de Casos de Uso
+
+## 4.1. Atores
+
+### 4.1.1. Funcionário
+
+Este ator representa os funcionários que irão interagir com o sistema para realizar cadastros e visualizar os planos de manejo de gado
+
+### 4.1.2. Fazendeiro
+
+Este ator representa o dono da fazenda e herda todas as funcionalidades do funcionário, além de possuir algumas funcionalidades, como o cadastro do módulo financeiro.
+
+## 4.2 Diagrama de Caso de Uso
 
 [Modelo de caso de uso](Modelo de caso de uso)
 
+# 5. Visão lógica
 
-# 4. Visão lógica
+## 5.1. Visão Geral
 
-
-## 4.1. Visão Geral
-
-
-## 4.2. Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+## 5.2. Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
 
-### 4.2.1. View
+### 5.2.1. View
 
 
-### 4.2.2. Controller
+### 5.2.2. Controller
 
 
-### 4.2.3. Model
+### 5.2.3. Model

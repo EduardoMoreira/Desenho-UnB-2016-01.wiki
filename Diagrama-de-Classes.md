@@ -3,9 +3,9 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-02/04/2016|1.0|Criação do documento e do primeiro diagrama de classes|Eduardo Moreira
-03/04/2016|1.1|Segunda versão do diagrama de classes|Eduardo Moreira
-04/04/2016|1.2|Terceira versão do diagrama de classes|Eduardo Moreira
+02/04/2016|0.1|Criação do documento e do primeiro diagrama de classes|Eduardo Moreira
+03/04/2016|0.2|Segunda versão do diagrama de classes|Eduardo Moreira
+04/04/2016|0.5|Terceira versão do diagrama de classes|Eduardo Moreira
 
 
 # 1. Definição

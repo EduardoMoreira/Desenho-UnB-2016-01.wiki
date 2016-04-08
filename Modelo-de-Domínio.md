@@ -10,7 +10,7 @@ O modelo de domínio é uma visualização dos conceitos de domínio, sendo simi
 
 # 2. Modelo de Domínio
 
-## 2.1. Versão 1.0
+## Versão 1.0
 
 O entendimento do modelo de domínio foi obtido após reuniões presenciais com o cliente, que forneceu uma visão da dinâmica da fazenda e o relacionamento das entidades envolvidas.
 

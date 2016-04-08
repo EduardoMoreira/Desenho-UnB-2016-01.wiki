@@ -126,7 +126,7 @@ Benefícios para o cliente|Recursos de suporte
 Manter o registro de seus bens (máquinas, animais, funcionários e terras)|Permite o cadastro facilitado de todo o inventário da fazenda
 Reduzir o esforço gasto com a logística de transporte do gado e aumentar produtividade de leite|Auxiliar no gerenciamento da locomoção do gado entre os currais e retirada do leite com avisos periódicos no sistema
 Auxiliar na tomada de decisões administrativas da fazenda|Geração de relatório com o detalhamento de receitas e despesas da fazenda
-Diminuir o tempo em que o gado fértil não é [inseminado](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Glossary-I)|Auxiliar no gerenciamento do período fértil do gado com avisos periódicos no sistema
+Diminuir o tempo em que o gado fértil não é [inseminado](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Letra-I)|Auxiliar no gerenciamento do período fértil do gado com avisos periódicos no sistema
 
 # 5. Recursos do Produto
 * **Cadastrar recursos:** Manter as informações sobre as máquinas, animais, funcionários e terras da fazenda.

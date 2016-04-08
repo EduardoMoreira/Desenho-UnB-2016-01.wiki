@@ -14,7 +14,7 @@
 |             | ~~Elaborar documento de visão~~                        |20/03|23/03| Concluída|
 |             | ~~Criar plano de iteração 1~~                          |20/03|23/03| Concluída |
 |             | ~~Preparar ambiente de desenvolvimento~~               |20/03|23/03| Concluída |
-|**Elaboração**|                                                       |00/00|00/00||
+|**Elaboração**|                                                       |24/03|08/04|Em andamento|
 |              |                                                       |00/00|00/00||
 |              |                                                       |00/00|00/00||
 |              |                                                       |00/00|00/00||

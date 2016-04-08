@@ -87,3 +87,7 @@ Este ator representa o dono da fazenda e herda todas as funcionalidades do funci
 
 
 ### 5.2.3. Model
+
+
+
+[Diagrama de Classes](Diagrama de Classes)

@@ -74,7 +74,9 @@ Proprietário da Fazenda|Usuário final da aplicação|Preencher inventário, re
 Funcionário|Auxiliar no preenchimento do inventário, criar planos estratégicos e acompanhar planejamento semanal
 
 ## 3.3. Ambiente do Usuário
-O _software_ poderá ser utilizado em uma aplicação _desktop_ o qual será instalado em sistemas operacionais de computadores de mesa (ou _desktops_) ou portáteis (_laptops_ ou _notebooks_) - como _Windows_, _MacOS_ e distribuições _Linux_.
+O software poderá ser utilizado através de navegadores que tenham acesso à internet, tendo como exemplo de navegadores compatíveis:
+* Google Chrome;
+* Mozilla Firefox;
 
 ## 3.4. Perfis dos Envolvidos
 ### 3.4.1 Desenvolvedores

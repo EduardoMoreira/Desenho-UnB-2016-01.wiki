@@ -1,8 +1,8 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-31/03/2016|1.0|Criação do documento e criação da primeira versão do modelo de domínio|Ebenezer Andrade e Omar Junior
-04/04/2016|1.1|Descrição do modelo|Eduardo Moreira
+31/03/2016|0.1|Criação do documento e criação da primeira versão do modelo de domínio|Ebenezer Andrade e Omar Junior
+04/04/2016|0.5|Descrição do modelo|Eduardo Moreira
 
 # 1. Definição
 

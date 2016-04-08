@@ -14,7 +14,7 @@ Um diagrama de classes é uma representação da estrutura e relações das clas
 Os Diagramas de Classes são continuamente evoluídos ao longo das iterações, contemplando os Casos de Uso priorizados para as iterações correspondentes.
 
 # 2. Diagrama de Classes
-## Versão 1.2
+## Versão 0.5
 
 ***
 
@@ -22,12 +22,12 @@ Os Diagramas de Classes são continuamente evoluídos ao longo das iterações, 
 
 ***
 
-## Versão 1.1
+## Versão 0.2
 ![](http://oi66.tinypic.com/29gobj7.jpg)
 
 ***
 
-## Versão 1.0
+## Versão 0.1
 ![](http://oi63.tinypic.com/jg19o4.jpg)
 
 ***

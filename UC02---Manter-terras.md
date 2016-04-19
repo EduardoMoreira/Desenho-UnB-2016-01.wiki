@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor
 ## UC02 - MANTER TERRA
 
 #### Descrição:
-Esse caso de uso é destinado ao funcionário que ao utilizar a aplicação poderá desfrutar de cadastrar, alterar, visualizar e excluir animais.
+Este caso de uso descreve como o fazendeiro irá cadastrar a o tamanho de suas terras para prover de uma futura consulta, alteração e modificação do tamanho de suas terras
 
 #### Ator principal
 Fazendeiro
@@ -28,18 +28,13 @@ Nesta página haverão as seguintes opções:
 * Atualizar terra [FA02]
 * Excluir terra [FA03]
 
-  1. 
 
 #### Fluxos alternativos:
 
 * **[FA01] Visualizar terras**
 
-  1.
-
 * **[FA02] Atualizar terra**
-  
-  1. 
-
+ 
 * **[FA03] Excluir terra**
 
-  1. 
+

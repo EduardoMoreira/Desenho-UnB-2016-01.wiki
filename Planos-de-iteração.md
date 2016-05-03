@@ -1,7 +1,7 @@
 # 1. Introdução
 
 ## 1.1. Finalidade
-Este documento tem a finalidade de auxiliar no planejamento de tarefas e atividades a serem realizadas na iteração 0 deste projeto.
+Este documento tem a finalidade de auxiliar no planejamento de tarefas e atividades a serem realizadas em uma iteração deste projeto.
 ## 1.2. Escopo
 Este Plano de Iteração é referente ao projeto da aplicação FarManager, aplicação que visa o auxílio do planejamento e controle de recursos de uma fazenda agropecuária. Ele auxiliará na organização da equipe de _stakeholders_ que realizam as atividades de gerenciamento e desenvolvimento do projeto.
 
@@ -25,3 +25,7 @@ Glossário|Lista de termos relevantes e suas definições. Visa minimizar esse p
 **Casos de Uso** – Esta seção visa apresentar os casos de uso que serão desenvolvidos nesta iteração.
 
 **Critérios de Avaliação** – Esta seção apresenta quais os critérios utilizados para determinar a conclusão parcial ou total da iteração.
+
+# 2. O Plano
+
+> ## [Plano de iteração 1](Plano de iteração 1)

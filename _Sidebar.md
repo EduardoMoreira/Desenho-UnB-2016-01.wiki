@@ -41,7 +41,7 @@
 
 [Cronograma geral](Cronograma)
 
-> #### Planos de iteração
+> #### [Planos de iteração](Planos de iteração)
 
 > [Plano de iteração 1](Plano de iteração 1)
 

@@ -26,6 +26,8 @@ Glossário|Lista de termos relevantes e suas definições. Visa minimizar esse p
 
 **Critérios de Avaliação** – Esta seção apresenta quais os critérios utilizados para determinar a conclusão parcial ou total da iteração.
 
-# 2. O Plano
+## O plano de cada iteração podem ser acessados através dos links abaixo.
 
-> ## [Plano de iteração 1](Plano de iteração 1)
+> ### [Plano de iteração 1](Plano de iteração 1)
+
+> ### [Plano de iteração 2](Plano de iteração 2)

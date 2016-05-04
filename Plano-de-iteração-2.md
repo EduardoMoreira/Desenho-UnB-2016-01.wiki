@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 ## Iteração 2
 Marco|Descrição|Recursos|Documento relacionado
 -----|---------|--------|---------------------
-Refinamento de Diagramas|Realizar escolha do tema através de reuniões informais com a equipe do projeto|Ebenézer Andrade, Eduardo Moreira, Matheus Silva e Omar Junior|[5W2H](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/5W2H)
+Refinamento de Diagramas|Realizar o refinamento de diagramas estáticos ([Diagrama de Classe](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Diagrama%20de%20Classes), [Diagrama de Sequência](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Diagrama%20de%20Sequ%C3%AAncia%20do%20Sistema))|Ebenézer Andrade, Eduardo Moreira, Matheus Silva e Omar Junior|[5W2H](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/5W2H)
 [Cronograma geral](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Cronograma)|Documento para auxiliar no planejamento e organização do projeto|Ebenezer Andrade|---
 [Organograma](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Organograma)|Abstração do tema|Ebenezer Andrade|---
 [Modelo de caso de uso](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Modelo%20de%20Caso%20de%20Uso)|Modelo da funcionalidade e ambiente do sistema|Ebenezer Andrade e Omar Junior|[Organograma](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Organograma)

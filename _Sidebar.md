@@ -25,6 +25,8 @@
 
 > [UC02 - Manter terras](UC02 - Manter terras)
 
+> [UC03 - Gerar relatório de inventário](UC03 - Gerar relatório de inventário)
+
 [Especificação Suplementar](Especificação Suplementar)
 
 ### Design

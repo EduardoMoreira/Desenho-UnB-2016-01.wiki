@@ -37,6 +37,8 @@
 
 [Diagrama de Sequência do Sistema](Diagrama de Sequência do Sistema)
 
+[Diagrama de Sequência](Diagrama de Sequência)
+
 [Folha de Estilo](Folha de Estilo)
 
 ### Gerência de Projeto

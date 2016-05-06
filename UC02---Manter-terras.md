@@ -41,20 +41,20 @@ Para cada uma das opções, o usuário poderá realizar:
 #### Fluxos alternativos:
 
 * **[FA01] Cadastro terras**
-Após o passo 2 do fluxo principal, o usuário poderá selecionar a opção cadastrar nova `Terra`:
+Após o passo 2 do fluxo principal, o usuário poderá selecionar a opção `Cadastrar nova Terra`:
 1. O sistema solicita o preenchimento dos dados do tipo de terra selecionado. [RN01]
 2. O funcionário preenche os dados e seleciona a opção `Salvar`
 3. O caso de uso é encerrado.
 
 * **[FA02] Alteração terra**
-Após o passo 2 do fluxo principal, o usuário poderá selecionar a opção 'alterar':
+Após o passo 2 do fluxo principal, o usuário poderá selecionar a opção `Alterar`:
 1. O sistema exibe o formulário do animal preenchido.
 2. O funcionário realiza as alterações desejadas e solicita a confirmação da(s) alteração(oẽs).
 3. O sistema apresenta uma mensagem de confirmação da alteração.
 4. O caso de uso é encerrado.
 
 * **[FA03] Exclusão terra**
-Após o passo 2 do fluxo principal, o usuário poderá selecionar a opção 'excluir':
+Após o passo 2 do fluxo principal, o usuário poderá selecionar a opção `Excluir`:
 1. O sistema solicita confirmação para a exclusão.
 2. O funcionário confirma a solicitação da exclusão.
 3. O sistema exibe uma mensagem confirmando a exclusão do animal.

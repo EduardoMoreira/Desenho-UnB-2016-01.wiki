@@ -14,7 +14,7 @@ Este caso de uso descreve as etapas percorridas por um fazendeiro para realizar 
 #### Ator Principal
 Fazendeiro
 
-#### Ator secundário
+#### Ator Secundário
 Funcionário
 
 #### Pré-Condições

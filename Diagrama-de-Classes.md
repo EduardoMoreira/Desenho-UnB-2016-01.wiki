@@ -7,6 +7,7 @@ Data|Versão|Descrição|Autor
 03/04/2016|0.2|Segunda versão do diagrama de classes|Eduardo Moreira
 04/04/2016|0.3|Terceira versão do diagrama de classes|Eduardo Moreira
 30/04/2016|0.4|Quarta versão do diagrama de classes|Ebenezer Andrade e Omar Júnior
+06/05/2016|0.5|Quinta versão do diagrama de classes|Ebenezer Andrade, Eduardo Moreira, Matheus Silva e Omar Júnior
 
 
 # 1. Definição

@@ -1,9 +1,9 @@
-### **Versão 0.1**
+### **Versão 1.0**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-19/04/2016|0.1|Criação do documento|Ebenezer Andrade
+02/05/2016|1.0|Criação do documento|Eduardo Moreira
 
 ## UC02 - MANTER TERRA
 
@@ -14,27 +14,48 @@ Este caso de uso descreve como o fazendeiro irá cadastrar a o tamanho de suas t
 Fazendeiro
 
 #### Pré-Condições
-
-#### Pos-Condições
+O Fazendeiro deverá estar logado.
 
 ### Fluxo de Eventos
 
 #### Fluxo Principal
-Este caso de uso é iniciado quando o funcionário seleciona a opção para cadastrar terra.
+Este caso de uso é iniciado quando o funcionário seleciona a opção Terras na barra superior da página
 
-Nesta página haverão as seguintes opções:
-* Cadastrar terra
-* Visualizar terra [FA01]
-* Atualizar terra [FA02]
-* Excluir terra [FA03]
+Haverão as seguintes opções:
+* Terra Plantio
+* Pasto
+* Piquete
+* Terra Nua
 
+Para cada uma das opções, o usuário poderá realizar:
+* Listagem 
+* Cadastro [FA01]
+* Alteração [FA02]
+* Exclusão [FA03]
+
+1. O usuário seleciona uma das opções [Terra Plantio, Pasto, Piquete ou Terra Nua]
+2. O sistema apresenta a listagem de Terras selecionada
+3. O funcionário poderá alterar [FA02] ou excluir [FA03] qualquer terra da listagem
+4. O caso de uso é encerrado.
 
 #### Fluxos alternativos:
 
-* **[FA01] Visualizar terras**
+* **[FA01] Cadastro terras**
+Após o passo 2 do fluxo principal, o usuário poderá selecionar a opção cadastrar nova `Terra`:
+1. O sistema solicita o preenchimento dos dados do tipo de terra selecionado. [RN01]
+2. O funcionário preenche os dados e seleciona a opção `Salvar`
+3. O caso de uso é encerrado.
 
-* **[FA02] Atualizar terra**
- 
-* **[FA03] Excluir terra**
+* **[FA02] Alteração terra**
+Após o passo 2 do fluxo principal, o usuário poderá selecionar a opção 'alterar':
+1. O sistema exibe o formulário do animal preenchido.
+2. O funcionário realiza as alterações desejadas e solicita a confirmação da(s) alteração(oẽs).
+3. O sistema apresenta uma mensagem de confirmação da alteração.
+4. O caso de uso é encerrado.
 
-
+* **[FA03] Exclusão terra**
+Após o passo 2 do fluxo principal, o usuário poderá selecionar a opção 'excluir':
+1. O sistema solicita confirmação para a exclusão.
+2. O funcionário confirma a solicitação da exclusão.
+3. O sistema exibe uma mensagem confirmando a exclusão do animal.
+4. O caso de uso é encerrado.

@@ -1,4 +1,4 @@
-### **Versão 0.4**
+### **Versão 0.5**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor

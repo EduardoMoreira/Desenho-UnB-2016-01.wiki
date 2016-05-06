@@ -4,24 +4,28 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 02/05/2016|1.0|Criação do documento|Eduardo Moreira
+06/05/2016|1.1|Revisão do documento|Ebenezer Andrade
 
 ## UC03 - GERAR RELATÓRIO DE INVENTÁRIO
 
 #### Descrição:
-Este caso de uso descreve como o fazendeiro consegue gerar o relatório de inventário para visualizar as informações gerais sobre seus patrimônios.
+Este caso de uso descreve as etapas percorridas por um fazendeiro para realizar a geração de um inventário e poder visualizar as informações de seus patrimônios previamente cadastrados. 
 
-#### Ator principal
+#### Ator Principal
 Fazendeiro
 
+#### Ator secundário
+Funcionário
+
 #### Pré-Condições
-O Fazendeiro deverá estar logado.
+O Fazendeiro/Funcionário deverá estar autenticado.
 
 #### Pos-Condições
-O relatório será gerado com sucesso.
+O relatório será gerado
 
 ### Fluxo de Eventos
 
 #### Fluxo Principal
-1. O fazendeiro seleciona a opção para gerar relatório de inventário
-2. O sistema apresenta o relatório de inventário com os patrimônios cadastrados
+1. O fazendeiro seleciona a opção para gerar relatório de inventário.
+2. O sistema apresenta o relatório de inventário com uma lista dos patrimônios cadastrados.
 

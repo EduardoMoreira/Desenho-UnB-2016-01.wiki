@@ -11,7 +11,12 @@ Um diagrama de Sequência é uma representação da sequência de eventos do sis
 
 Os Diagramas de Sequência são continuamente evoluídos ao longo das iterações, contemplando os Casos de Uso priorizados para as iterações correspondentes.
 
-# 2. Diagrama de Sequência
 
-### [UC03 - Gerar relatório de inventário](UC03 - Gerar relatório de inventário)
+#### Gerar Relatório
+
+*** 
+
+![](http://i68.tinypic.com/14avfa9.png)
+
+***
 

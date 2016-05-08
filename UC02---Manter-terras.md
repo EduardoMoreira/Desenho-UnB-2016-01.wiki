@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor
 ## UC02 - MANTER TERRA
 
 #### Descrição:
-Este caso de uso descreve como o fazendeiro irá cadastrar a o tamanho de suas terras para prover de uma futura consulta, alteração e modificação do tamanho de suas terras
+Este caso de uso descreve como o fazendeiro irá cadastrar as suas terras para prover de uma futura consulta, alteração e modificação do tamanho de suas terras
 
 #### Ator principal
 Fazendeiro

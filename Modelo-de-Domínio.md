@@ -19,4 +19,15 @@ O entendimento do modelo de domínio foi obtido após reuniões presenciais com 
 ![](http://i67.tinypic.com/ohtsop.png)
 
 ***
+
+
+***
+
+![](http://s32.postimg.org/mslwu3cph/modelo_de_dom_nio.png)
+
+***
 _A estrutura da wiki não permite a visualização do diagrama com qualidade, neste caso é recomendado abrir a imagem separadamente em uma nova guia ou fazer o download da mesma_
+
+
+
+

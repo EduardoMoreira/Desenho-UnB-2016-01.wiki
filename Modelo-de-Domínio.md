@@ -8,6 +8,8 @@ Data|Versão|Descrição|Autor
 
 O modelo de domínio é uma visualização dos conceitos de domínio, sendo similar a um modelo estático de informações das entidades de domínio (LARMAN, 2007).
 
+_A estrutura da wiki não permite a visualização do diagrama com qualidade, neste caso é recomendado abrir a imagem separadamente em uma nova guia ou fazer o download da mesma._
+
 # 2. Modelo de Domínio
 
 ## Versão 2.0
@@ -20,6 +22,7 @@ O entendimento do modelo de domínio foi obtido após reuniões presenciais com 
 
 ***
 
+## Versao 1.0
 
 ***
 

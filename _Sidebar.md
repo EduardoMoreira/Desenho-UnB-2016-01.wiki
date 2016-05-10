@@ -27,6 +27,8 @@
 
 > [UC03 - Gerar relatório de inventário](UC03 - Gerar relatório de inventário)
 
+> [UC04 - Manter equipamento rural](UC04 - Manter equipamento rural)
+
 [Especificação Suplementar](Especificação Suplementar)
 
 ### Design
@@ -50,3 +52,5 @@
 > [Plano de iteração 1](Plano de iteração 1)
 
 > [Plano de iteração 2](Plano de iteração 2)
+
+

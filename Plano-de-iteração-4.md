@@ -15,7 +15,7 @@ Refinamento de diagramas dinâmicos|---|Eduardo Moreira e Matheus Silva|[Diagram
 # 3. Casos de Uso
 Para esta iteração foram priorizados dois casos de uso:
 * UC07 - Manter estoque  de grãos
-* UC07 - Realizar plano de manejo de gado
+* UC08 - Realizar plano de manejo de gado
 
 # 4. Critérios de Avaliação
 Os seguintes critérios devem ser totalmente atingidos para que a iteração tenha atingido plenamente seus objetivos:

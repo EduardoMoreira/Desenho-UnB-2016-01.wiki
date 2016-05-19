@@ -29,6 +29,10 @@
 
 > [UC04 - Manter equipamento rural](UC04 - Manter equipamento rural)
 
+> [UC05 - Manter funcionario](UC05 - Manter funcionario)
+
+> [UC06 - Realizar plano de ciclo do animal](UC06 - Realizar plano de ciclo do animal)
+
 [Especificação Suplementar](Especificação Suplementar)
 
 ### Design

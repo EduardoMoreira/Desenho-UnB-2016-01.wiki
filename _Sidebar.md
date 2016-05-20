@@ -33,6 +33,8 @@
 
 > [UC06 - Realizar plano de ciclo do animal](UC06 - Realizar plano de ciclo do animal)
 
+> [UC07 - Manter graos](UC07 - Manter graos)
+
 [Especificação Suplementar](Especificação Suplementar)
 
 ### Design

@@ -48,7 +48,7 @@
 
 [Diagrama de Sequência](Diagrama de Sequência) :ballot_box_with_check: 
 
-[Folha de Estilo](Folha de Estilo)
+[Folha de Estilo](Folha de Estilo) :white_check_mark: 
 
 ### Gerência de Projeto
 

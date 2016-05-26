@@ -5,14 +5,14 @@
 [E](Letra-E) - [G](Letra-G) - [I](Letra-I) - [O](Letra-O) - [P](Letra-P) - [T](Letra-T)
 ### Modelagem do negócio
 
-[Regras de Negócio](Regras-de-Negócio)
+> [Regras de Negócio](Regras-de-Negócio) :+1: 
 
-[Modelo de domínio](Modelo de Domínio)
+> [Modelo de domínio](Modelo de Domínio) :+1: 
 ### Requisitos
 
-> [5W2H](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/5W2H)
+> [5W2H](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/5W2H) :+1: 
 
-> [Organograma](Organograma)
+> [Organograma](Organograma) :+1: 
 
 > [Documento de Visão](Documento de Visão) :+1: 
 

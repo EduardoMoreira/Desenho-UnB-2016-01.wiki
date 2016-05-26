@@ -16,7 +16,9 @@ Refinamento de diagramas dinâmicos|---|Eduardo Moreira e Matheus Silva|[Diagram
 Para esta iteração foram priorizados dois casos de uso:
 
 UC04 - Manter equipamento rural
+
 UC05 - Manter funcionario
+
 UC06 - Realizar plano de ciclo do animal
 
 # 4. Critérios de Avaliação

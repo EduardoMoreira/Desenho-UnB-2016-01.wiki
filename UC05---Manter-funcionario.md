@@ -21,8 +21,7 @@ Este caso de uso é iniciado quando o fazendeiro escolhe a opção de cadastrar 
 Nesta página haverão as seguintes opções:
 * Cadastrar funcionário
 * Visualizar listagem de funcionários [FA01]
-* Alterar funcionário [FA02]
-* Excluir funcionário [FA03]
+* Alterar funcionário [FA02]* Excluir funcionário [FA03]
 
   1. O fazendeiro seleciona a opção: Cadastrar novo funcionário.
   2. O sistema solicita o preenchimento dos dados do funcionário. [RN01]

@@ -7,7 +7,7 @@ Data|Versão|Descrição|Autor
 26/05/2016|1.1|Atualização do documento|Ebenezer Andrade
 
 # 2. Plano
-## Iteração 3
+## Iteração 4
 Marco|Descrição|Recursos|Documento relacionado
 -----|---------|--------|---------------------
 |Identificar e implementar padrões GoF|---|Todos integrantes|[Diagrama de Classe](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Diagrama%20de%20Classes)|

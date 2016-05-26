@@ -66,4 +66,4 @@
 
 ### Padrões de projeto GoF
 
-> ::ballot_box_with_check: [Observer](Observer) 
+> :ballot_box_with_check: [Observer](Observer) 

@@ -22,7 +22,7 @@
 
 #### Especificação de casos de uso
 
-> [UC01 - Manter animais](UC01 - Manter animais) :ballot_box_with_check: 
+> [UC01 - Manter animais](UC01 - Manter animais) :white_check_mark:  
 
 > [UC02 - Manter terras](UC02 - Manter terras) :ballot_box_with_check: 
 

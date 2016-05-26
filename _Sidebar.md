@@ -28,7 +28,7 @@
 
 > :ballot_box_with_check: [UC03 - Gerar relatório de inventário](UC03 - Gerar relatório de inventário)  
 
-> :ballot_box_with_check:  [UC04 - Manter equipamento rural](UC04 - Manter equipamento rural) 
+> :white_check_mark:  [UC04 - Manter equipamento rural](UC04 - Manter equipamento rural) 
 
 > :white_check_mark: [UC05 - Manter funcionario](UC05 - Manter funcionario)  
 

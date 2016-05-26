@@ -9,9 +9,10 @@ Data|Versão|Descrição|Autor
 ## Iteração 3
 Marco|Descrição|Recursos|Documento relacionado
 -----|---------|--------|---------------------
-Refinamento de diagramas estáticos|---|Ebenezer Andrade e Omar Junior|[Diagrama de Classe](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Diagrama%20de%20Classes)
-Refinamento de diagramas dinâmicos|---|Eduardo Moreira e Matheus Silva|[Diagrama de Sequência](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Diagrama%20de%20Sequ%C3%AAncia%20do%20Sistema)
-
+|Identificar padrões GRASP|---|Todos integrantes|[Diagrama de Classe](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Diagrama%20de%20Classes)|
+Implementação do UC-04|---|Omar Junior e Eduardo Moreira|[UC04 - Manter equipamento rural](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/UC04%20-%20Manter%20equipamento%20rural)
+Implementação do UC-05|---|Eduardo Moreira e Matheus Silva|[UC05 - Manter funcionario](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/UC05%20-%20Manter%20funcionario)
+Implementação do UC-06|---|Ebenezer Andrade e Omar Junior|[UC06 - Realizar plano de ciclo do animal](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/UC06%20-%20Realizar%20plano%20de%20ciclo%20do%20animal)
 # 3. Casos de Uso
 Para esta iteração foram priorizados dois casos de uso:
 
@@ -23,3 +24,7 @@ UC06 - Realizar plano de ciclo do animal
 
 # 4. Critérios de Avaliação
 Os seguintes critérios devem ser totalmente atingidos para que a iteração tenha atingido plenamente seus objetivos:
+* O equipamento rural deve ser mantido pela aplicação, onde o fazendeiro poderá realizar operações como cadastrar, editar, visualizar e remover um equipamento rural.
+* O funcionário deve ser mantido pela aplicação, onde o fazendeiro poderá realizar operações como cadastrar, editar, visualizar e remover um funcionário.
+* O plano de ciclo de animal deve apresentar uma listagem dos animais para a realização da inseminação
+* Padrões de projeto GRASP deve ser identificados no diagrama de classes.

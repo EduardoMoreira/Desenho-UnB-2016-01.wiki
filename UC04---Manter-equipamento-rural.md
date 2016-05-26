@@ -41,7 +41,7 @@ Nesta página haverão as seguintes opções:
   3. O fazendeiro, ao clicar em um animal, poderá alterar ou excluir esse equipamento rural. [FA02][FA03]
   4. O caso de uso é encerrado.
     
-* **[FA02] Alterar funcionário**
+* **[FA02] Alterar equipamento rural**
   
   1. O fazendeiro seleciona a opção: Alterar um equipamento rural.
   2. O sistema exibe uma lista com todos os equipamentos rurais disponíveis.
@@ -51,7 +51,7 @@ Nesta página haverão as seguintes opções:
   6. O sistema apresenta uma mensagem de confirmação da alteração.
   7. O caso de uso é encerrado.
 
-* **[FA03] Excluir funcionário**
+* **[FA03] Excluir equipamento rural**
 
   1. O fazendeiro seleciona a opção: Excluir um equipamento rural.
   2. O sistema exibe uma lista com todos os equipamentos rurais disponíveis.

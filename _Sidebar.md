@@ -58,7 +58,7 @@
 
 >  :white_check_mark: [Plano de iteração 1](Plano de iteração 1)  
 
->  :ballot_box_with_check: [Plano de iteração 2](Plano de iteração 2)  
+>  :white_check_mark: [Plano de iteração 2](Plano de iteração 2)  
 
 >  :ballot_box_with_check: [Plano de iteração 3](Plano de iteração 3)  
 

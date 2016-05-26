@@ -18,7 +18,7 @@
 
 > [Modelo de caso de uso](Modelo de Caso de Uso) :+1: 
 
-> [Contrato de Operações](Contrato de Operações) :+1: 
+> [Contrato de Operações](Contrato de Operações) :-1: 
 
 > #### Especificação de casos de uso
 > [UC01 - Manter animais](UC01 - Manter animais)

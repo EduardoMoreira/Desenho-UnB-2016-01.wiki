@@ -14,12 +14,13 @@ Este caso de uso descreve como o fazendeiro irá visualizar o plano de ciclo de 
 Fazendeiro
 
 ### Pré-Condição
-O fazendeiro deverá estar logado
+O fazendeiro deverá estar logado;
+E a vaca deve estar com a data de desamamentação cadastrada.
 
 ### Fluxo de Eventos
 
 #### Fluxo Principal
-Este caso de uso é iniciado quando o funcionário escolhe a opção plano de ciclo. 
+Este caso de uso é iniciado quando o funcionário escolhe a opção plano de ciclo.
 
 Nesta página será apresentado uma lista para consulta 
 

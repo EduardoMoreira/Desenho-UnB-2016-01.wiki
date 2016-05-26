@@ -16,7 +16,7 @@ Fazendeiro
 ### Pré-Condição
 1. O fazendeiro deverá estar logado.
 
-2. Vaca deve estar com a data de desamamentação cadastrada.
+2. Vaca deverá estar com a data de desamamentação cadastrada.
 
 ### Fluxo de Eventos
 

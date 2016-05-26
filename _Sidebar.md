@@ -40,15 +40,15 @@
 
 ### Design
 
-[Documento de Arquitetura](Documento de Arquitetura) :ballot_box_with_check: 
+> [Documento de Arquitetura](Documento de Arquitetura) :ballot_box_with_check: 
 
-[Diagrama de Classes](Diagrama de Classes) :ballot_box_with_check: 
+> [Diagrama de Classes](Diagrama de Classes) :ballot_box_with_check: 
 
-[Diagrama de Sequência do Sistema](Diagrama de Sequência do Sistema) :ballot_box_with_check: 
+> [Diagrama de Sequência do Sistema](Diagrama de Sequência do Sistema) :ballot_box_with_check: 
 
-[Diagrama de Sequência](Diagrama de Sequência) :ballot_box_with_check: 
+> [Diagrama de Sequência](Diagrama de Sequência) :ballot_box_with_check: 
 
-[Folha de Estilo](Folha de Estilo) :white_check_mark: 
+> [Folha de Estilo](Folha de Estilo) :white_check_mark: 
 
 ### Gerência de Projeto
 

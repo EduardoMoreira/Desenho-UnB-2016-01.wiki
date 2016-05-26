@@ -32,7 +32,7 @@
 
 > [UC05 - Manter funcionario](UC05 - Manter funcionario) :white_check_mark: 
 
-> [UC06 - Realizar plano de ciclo do animal](UC06 - Realizar plano de ciclo do animal) :ballot_box_with_check: 
+> [UC06 - Realizar plano de ciclo do animal](UC06 - Realizar plano de ciclo do animal) :white_check_mark:  
 
 > [UC07 - Manter graos](UC07 - Manter graos) :ballot_box_with_check: 
 
@@ -56,7 +56,7 @@
 
 > #### [Planos de iteração](Planos de iteração)
 
-> [Plano de iteração 1](Plano de iteração 1) :ballot_box_with_check: 
+> [Plano de iteração 1](Plano de iteração 1) :white_check_mark:  
 
 > [Plano de iteração 2](Plano de iteração 2) :ballot_box_with_check: 
 

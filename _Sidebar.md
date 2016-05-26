@@ -35,7 +35,7 @@
 
 > [UC07 - Manter graos](UC07 - Manter graos)
 
-[Especificação Suplementar](Especificação Suplementar)
+> [UC08 - Realizar plano de manejo de gado](UC08 - Realizar plano de manejo de gado)
 
 ### Design
 

@@ -1,4 +1,4 @@
-### **Versão 1.3**
+### **Versão 3.0**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
@@ -23,6 +23,8 @@ _A estrutura da wiki não permite a visualização dos diagramas com qualidade, 
 ![](http://i68.tinypic.com/34zzxtx.png)
 
 ***
+
+## Versão 2.0
 
 ![](http://i64.tinypic.com/2ykyr09.png)
 

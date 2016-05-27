@@ -20,7 +20,7 @@ _A estrutura da wiki não permite a visualização dos diagramas com qualidade, 
 
 ***
 
-![](http://postimg.org/image/k70j8kjej/)
+![](http://i68.tinypic.com/34zzxtx.png)
 
 ***
 

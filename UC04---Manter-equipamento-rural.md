@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor
 ## UC05 - MANTER EQUIPAMENTO RURAL
 
 #### Descrição:
-Esse caso de uso é destinado ao fazendeiro que ao utilizar a aplicação poderá desfrutar de cadastrar, alterar, visualizar e excluir equipamentos rurais.
+Esse caso de uso é destinado ao fazendeiro que ao utilizar a aplicação poderá cadastrar, alterar, visualizar e excluir equipamentos rurais.
 
 #### Ator principal
 Fazendeiro

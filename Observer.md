@@ -10,7 +10,7 @@ Data|Versão|Descrição|Autor
 
 ### 1.1. Finalidade
 	
-Este documento fornece uma visão geral da aplicação do padrão comportamental: Observer
+Este documento fornece uma visão geral da aplicação do padrão comportamental Observer aplicado no contexto do FarmManager.
 
 ### 1.2. Intenção
 	

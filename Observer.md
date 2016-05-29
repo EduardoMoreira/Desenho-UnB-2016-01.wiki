@@ -44,7 +44,7 @@ Este documento possui como referência o livro: [Design Patterns: Elements of Re
 
 ### 3.1 Necessidade
 
-No contexto do FarmManager tem-se a necessidade de verificar se alguma quantidade de grãos (milho ou soja) entraram ou saíram do estoque. Dessa forma, ao serem atualizados tem seu estado modificado. Foi então inventada uma classe com o nome MovimentacaoGrao a qual é observada pelas classes Milho e Soja.
+No contexto do FarmManager tem-se a necessidade de verificar se alguma quantidade de grãos (milho ou soja) entraram ou saíram do estoque. Dessa forma, ao serem atualizados tem seu estado modificado. Foi então inventada uma classe com o nome MovimentacaoGrao a qual é observada pelas classes Milho e Soja que terão suas quantidades atualizadas de acordo com que é feito uma movimentação.
 
 ### 3.2 Observer no diagrama de classe
 

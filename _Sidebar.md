@@ -35,7 +35,7 @@
 
 > :white_check_mark: [UC06 - Realizar plano de ciclo do animal](UC06 - Realizar plano de ciclo do animal) 
 
-> :ballot_box_with_check: [UC07 - Manter estoque de grãos](UC07 - Manter graos) 
+> :white_check_mark: [UC07 - Manter estoque de grãos](UC07 - Manter graos) 
 
 > :ballot_box_with_check: [UC08 - Realizar plano de manejo de gado](UC08 - Realizar plano de manejo de gado)  
 

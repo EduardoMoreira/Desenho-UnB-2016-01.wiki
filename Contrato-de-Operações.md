@@ -19,9 +19,9 @@ Documento que utiliza de uma forma pré e pós-condição para descrever modific
 
 **Pré-condições:** 
 * O fazendeiro está devidamente autenticado no sistema. 
-* Existe uma instância grao de Grão já criada.
+* Existe uma instância *grao* de Grão já criada.
 
 **Pós-condições:** 
-* O atributo quantidade da instância grao de Grão foi atualizado automaticamente.
-* A instância grao alterada foi salva.
+* O atributo quantidade da instância *grao* de Grão foi atualizado automaticamente.
+* A instância *grao* alterada foi salva.
 

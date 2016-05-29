@@ -44,7 +44,7 @@ Este documento possui como referência o livro: [Design Patterns: Elements of Re
 
 ### 3.1 Necessidade
 
-No contexto do farmManager tem-se a necessidade de verificar se novos grãos entraram no estoque, esses grãos são milho e soja. Então surgiu uma classe MovimentaçãoGrao ao qual é responsável por monitorar (Observar) os o comportamento das classes Milho e Soja.
+No contexto do farmManager tem-se a necessidade de verificar se novos grãos entraram no estoque, esses grãos são milho e soja e ao serem atualizados tem seu estado modificado, então surgiu uma classe MovimentacaoGrao ao qual é responsável por monitorar (Observar) os o comportamento das classes Milho e Soja.
 
 ### 3.2 Observer no diagrama de classe
 

@@ -11,7 +11,7 @@ Data|Versão|Descrição|Autor
 Esse caso de uso é destinado ao fazendeiro que ao utilizar a aplicação poderá cadastrar, alterar, visualizar e excluir grãos com o intuito de manter a informação de estoque atualizada.
 
 #### Ator principal
-Fazendeiro RN09
+Fazendeiro
 
 #### Pré-Condições
 O Fazendeiro deverá estar autenticado no sistema.
@@ -71,5 +71,5 @@ Nesta página haverão as seguintes opções:
 
 * **[FE01] Validação de dados**
 
-No passo [\[RN09\]]() do fluxo principal é verificado pelo sistema que um ou mais dados não foram validados (no formato e/ou obrigatoriedade de preenchimento). O sistema exibe uma mensagem de alerta ao Fazendeiro e retorna ao passo [ii] do fluxo principal.
+No passo [\[iv\]](#fluxo-principal) do fluxo principal é verificado pelo sistema que um ou mais dados não foram validados (no formato e/ou obrigatoriedade de preenchimento). O sistema exibe uma mensagem de alerta ao Fazendeiro e retorna ao passo [ii] do fluxo principal.
 

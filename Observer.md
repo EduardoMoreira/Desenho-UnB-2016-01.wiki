@@ -32,3 +32,12 @@ Este documento possui como referência o livro: [Design Patterns: Elements of Re
 
 **ConcreteObserver:** Implementa a **Observer**  para manter seu estado consistente com o tema, sendo a referência de um **ConcreteSubject**.
 
+### 2.2 Estrutura
+
+***
+
+![](http://i65.tinypic.com/1izd41.png)
+
+***
+
+## Aplicabilidade do Observer no FarmManager

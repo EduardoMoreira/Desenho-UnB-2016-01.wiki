@@ -24,8 +24,11 @@ Este documento possui como referência o livro: [Design Patterns: Elements of Re
 
 ### 2.1 Participantes
 
-*Subject: *  Provém de uma interface para vincular e desvincular objetos *observer*
-*Observer: *  Define uma interface de atualização de objetos que devem ser notificados de mudanças em um *Subject*.
-*ConcreteSubject: * Responsável por armazenar o estado de interesse dos objetos *ConcreteObserver*; e envia umas notificações ao seu observador quando seu estado é alterado.
-*ConcreteObserver: * Implementa a *Observer*  para manter seu estado consistente com o tema, sendo a referência de um *ConcreteSubject*.
+**Subject: **  Provém de uma interface para vincular e desvincular objetos **observer**
+
+**Observer: **  Define uma interface de atualização de objetos que devem ser notificados de mudanças em um **Subject**.
+
+**ConcreteSubject: ** Responsável por armazenar o estado de interesse dos objetos **ConcreteObserver**; e envia umas notificações ao seu observador quando seu estado é alterado.
+
+**ConcreteObserver: ** Implementa a **Observer**  para manter seu estado consistente com o tema, sendo a referência de um **ConcreteSubject**.
 

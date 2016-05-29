@@ -19,7 +19,7 @@
 
 > :white_check_mark:  [Modelo de caso de uso](Modelo de Caso de Uso) 
 
-> :ballot_box_with_check: [Contrato de Operações](Contrato de Operações) 
+> :white_check_mark: [Contrato de Operações](Contrato de Operações) 
 
 #### Especificação de casos de uso
 

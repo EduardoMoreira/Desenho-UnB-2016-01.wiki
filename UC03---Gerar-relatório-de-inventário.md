@@ -14,9 +14,6 @@ Este caso de uso descreve as etapas percorridas por um fazendeiro para realizar 
 #### Ator Principal
 Fazendeiro
 
-#### Ator Secundário
-Funcionário
-
 #### Pré-Condições
 O Fazendeiro/Funcionário deverá estar autenticado.
 
@@ -28,4 +25,6 @@ O relatório será gerado
 #### Fluxo Principal
 1. O fazendeiro seleciona a opção para gerar relatório de inventário.
 2. O sistema apresenta o relatório de inventário com uma lista dos patrimônios cadastrados.
+3. O fazendeiro seleciona a opção para exportar o relatório em  (.pdf ou .xls ou .doc).
+4. O fazendeiro realiza download automático do relatório no formato especificado. 
 

@@ -1,10 +1,10 @@
-### **Versão 1.0**
+### **Versão 1.1**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 29/05/2016|1.0|Criação do documento|Ebenezer Andrade e Omar Junior
-30/05/2016|1.0|Inserção do trecho do diagrama de classe com observer no contexto do FarmManager|Ebenezer Andrade e Omar Junior
+30/05/2016|1.1|Inserção do trecho do diagrama de classe com observer no contexto do FarmManager|Ebenezer Andrade
 
 
 ## 1. Introdução 

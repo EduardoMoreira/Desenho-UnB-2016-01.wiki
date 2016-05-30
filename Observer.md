@@ -50,6 +50,8 @@ No contexto do FarmManager tem-se a necessidade de verificar se alguma quantidad
 
 Essa sessão apresenta um corte onde está modelado o observer no diagrama de classes.
 
+![](http://i.imgur.com/0vtIhcT.png)
+
 ### 3.3 Código
 
 Esta sessão apresenta os link para os códigos de cada participante do padrão.

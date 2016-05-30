@@ -1,4 +1,4 @@
-### **Versão 0.5**
+### **Versão 0.6**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor
 04/04/2016|0.3|Terceira versão do diagrama de classes|Eduardo Moreira
 30/04/2016|0.4|Quarta versão do diagrama de classes|Ebenezer Andrade e Omar Júnior
 06/05/2016|0.5|Quinta versão do diagrama de classes|Ebenezer Andrade, Eduardo Moreira, Matheus Silva e Omar Júnior
-
+29/05/2016|0.6|Sexta versão do diagrama de classes|Ebenezer Andrade
 
 # 1. Definição
 Um diagrama de classes é uma representação da estrutura e relações das classes que servem de modelo para objetos.
@@ -17,20 +17,26 @@ Os Diagramas de Classes são continuamente evoluídos ao longo das iterações, 
 
 # 2. Diagrama de Classes
 
-## Versão 3.0
+## Versão 0.6
+
+***
+
+![](http://i.imgur.com/SIcg3GF.png)
+
+## Versão 0.5
 
 ***
 
 ![](http://i67.tinypic.com/2qvbhc4.png)
 
-## Versão 2.0
+## Versão 0.4
 
 ***
 
 ![](http://i66.tinypic.com/s1nj7p.png)
 
 ***
-## Versão 1.0
+## Versão 0.3
 
 ***
 

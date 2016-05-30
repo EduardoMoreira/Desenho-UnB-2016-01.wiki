@@ -4,6 +4,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 29/05/2016|1.0|Criação do documento|Ebenezer Andrade e Omar Junior
+30/05/2016|1.0|Inserção do trecho do diagrama de classe com observer no contexto do FarmManager|Ebenezer Andrade e Omar Junior
 
 
 ## 1. Introdução 
@@ -48,7 +49,7 @@ No contexto do FarmManager tem-se a necessidade de verificar se alguma quantidad
 
 ### 3.2 Observer no diagrama de classe
 
-Essa sessão apresenta um corte onde está modelado o observer no diagrama de classes.
+Essa sessão apresenta um corte onde está modelado o observer no [diagrama de classes](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Diagrama%20de%20Classes).
 
 ![](http://i.imgur.com/0vtIhcT.png)
 

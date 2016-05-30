@@ -43,7 +43,7 @@
 
 > :ballot_box_with_check: [Documento de Arquitetura](Documento de Arquitetura)  
 
-> :ballot_box_with_check: [Diagrama de Classes](Diagrama de Classes)  
+> :white_check_mark: [Diagrama de Classes](Diagrama de Classes)  
 
 > :ballot_box_with_check: [Diagrama de Sequência do Sistema](Diagrama de Sequência do Sistema) 
 
@@ -67,4 +67,6 @@
 
 ### Padrões de projeto GoF
 
-> :ballot_box_with_check: [Observer](Observer) 
+> :white_check_mark:  [Observer](Observer)
+
+> :ballot_box_with_check:[Strategy](Strategy)

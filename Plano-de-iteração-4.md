@@ -14,7 +14,7 @@ Marco|Descrição|Recursos|Documento relacionado
 |Identificar e implementar padrões GoF|---|Todos integrantes|[Diagrama de Classe](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Diagrama%20de%20Classes)|
 Implementação do UC-07|---|Omar Junior e Eduardo Moreira|[UC07 - Manter grãos](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/UC07%20-%20Manter%20graos)
 Implementação do UC-08|---|Eduardo Moreira e Matheus Silva|[UC08 - Realizar plano de manejo de gado](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/UC08%20-%20Realizar%20plano%20de%20manejo%20de%20gado)
-Implementação do UC-09|---|Eduardo Moreira e Ebenezer|[UC09 - Login](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/UC08%20-%20Realizar%20plano%20de%20manejo%20de%20gado)
+Implementação do UC-09|---|Eduardo Moreira e Ebenezer|[UC09 - Fazer Login](UC09 - Fazer Login)
 
 # 3. Casos de Uso
 Para esta iteração foram priorizados três casos de uso:

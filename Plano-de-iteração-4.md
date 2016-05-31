@@ -1,10 +1,11 @@
-### **Versão 1.1**
+### **Versão 1.2**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 10/05/2016|1.0|Criação do documento|Ebenezer Andrade
 26/05/2016|1.1|Atualização do documento|Ebenezer Andrade
+30/05/2016|1.2|Inclusão do UC Login|Eduardo Moreira
 
 # 2. Plano
 ## Iteração 4

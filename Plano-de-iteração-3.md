@@ -16,7 +16,7 @@ Implementação do UC-04|---|Eduardo Moreira, Matheus Silva e Omar Junior|[UC04 
 Implementação do UC-05|---|Eduardo Moreira e Ebenezer Andrade|[UC05 - Manter funcionario](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/UC05%20-%20Manter%20funcionario)
 Implementação do UC-06|---|Eduardo Moreira, Matheus Silva e Omar Junior|[UC06 - Realizar plano de ciclo do animal](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/UC06%20-%20Realizar%20plano%20de%20ciclo%20do%20animal)
 # 3. Casos de Uso
-Para esta iteração foram priorizados dois casos de uso:
+Para esta iteração foram priorizados três casos de uso:
 
 UC04 - Manter equipamento rural
 

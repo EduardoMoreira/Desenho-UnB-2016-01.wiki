@@ -71,4 +71,15 @@
 
 > :white_check_mark:  [Observer](Observer)
 
+> :ballot_box_with_check:[Template Method](Template Method)
+
+> :ballot_box_with_check:[Composite](Composite)
+
 > :ballot_box_with_check:[Strategy](Strategy)
+
+> :ballot_box_with_check:[Factory Method](Factory Method)
+
+> :ballot_box_with_check:[Iterator](Iterator)
+
+> :ballot_box_with_check:[Provider](Provider)
+

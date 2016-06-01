@@ -39,7 +39,7 @@ Este documento possui como referência o livro: [Design Patterns: Elements of Re
 
 
 
-### 3.2 Observer no diagrama de classe
+### 3.2 Strategy no diagrama de classe
 
 Essa sessão apresenta um corte onde está modelado o strategy no [diagrama de classes](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Diagrama%20de%20Classes)
 

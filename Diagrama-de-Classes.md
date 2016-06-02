@@ -23,7 +23,7 @@ Os Diagramas de Classes são continuamente evoluídos ao longo das iterações, 
 
 ***
 
-![](http://imgur.com/W2YIlT7.png)
+![](http://imgur.com/NOrJDuE.png)
 
 ## Versão 3.0
 

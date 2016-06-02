@@ -19,6 +19,12 @@ Os Diagramas de Classes são continuamente evoluídos ao longo das iterações, 
 
 # 2. Diagrama de Classes
 
+## Versão 5.0
+
+***
+
+![](http://imgur.com/lGwCTd3.png)
+
 ## Versão 4.0
 
 ***

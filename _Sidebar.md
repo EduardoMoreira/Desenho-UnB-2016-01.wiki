@@ -79,7 +79,6 @@
 
 > :ballot_box_with_check:[Factory Method](Factory Method)
 
-> :ballot_box_with_check:[Iterator](Iterator)
+> :white_check_mark:[Iterator](Iterator)
 
-> :ballot_box_with_check:[Provider](Provider)
-
+> :white_check_mark:[Provider](Provider)

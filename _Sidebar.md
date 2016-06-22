@@ -55,7 +55,9 @@
 
 > :ballot_box_with_check: [Diagrama de Sequência](Diagrama de Sequência)  
 
->  :white_check_mark: [Folha de Estilo](Folha de Estilo) 
+>  :white_check_mark: [Folha de Estilo](Folha de Estilo)
+
+> :ballot_box_with_check:[Memorias Tecnicas](Memórias Técnicas)
 
 ### Gerência de Projeto
 

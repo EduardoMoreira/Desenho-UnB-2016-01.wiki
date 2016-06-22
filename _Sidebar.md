@@ -41,9 +41,9 @@
 
 > :white_check_mark: [UC09 - Fazer Login](UC09 - Fazer Login)
 
-> :ballot_box_with_check: [UC10 - Manter Ordenha](UC10 - Manter Ordenha)
+> :white_check_mark: [UC10 - Manter Ordenha](UC10 - Manter Ordenha)
 
-> :ballot_box_with_check: [UC11 - Manter Vacina](UC11 - Manter Vacina)
+> :white_check_mark: [UC11 - Manter Vacina](UC11 - Manter Vacina)
 
 ### Design
 

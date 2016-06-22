@@ -57,7 +57,7 @@
 
 >  :white_check_mark: [Folha de Estilo](Folha de Estilo)
 
-> :ballot_box_with_check: [Memórias Técnicas](Memorias Tecnicas)
+> :ballot_box_with_check: [Memórias Técnicas](Memórias Técnicas)
 
 ### Gerência de Projeto
 

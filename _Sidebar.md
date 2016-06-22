@@ -39,7 +39,11 @@
 
 > :white_check_mark: [UC08 - Realizar plano de manejo de gado](UC08 - Realizar plano de manejo de gado)  
 
-> :white_check_mark: [UC09 - Fazer Login](UC09 - Fazer Login)  
+> :white_check_mark: [UC09 - Fazer Login](UC09 - Fazer Login)
+
+> :ballot_box_with_check: [UC10 - Manter Ordenha](UC10 - Manter Ordenha)
+
+> :ballot_box_with_check: [UC11 - Manter Vacina](UC11 - Manter Vacina)
 
 ### Design
 

@@ -73,7 +73,7 @@ Este ator representa o dono da fazenda e herda todas as funcionalidades do funci
 
 [Modelo de caso de uso](Modelo de caso de uso)
 
-# 5. Visão lógica
+# 5. Visões Arquiteturais
 
 ## 5.1. Visão Geral
 
@@ -89,18 +89,30 @@ O pacote Tests, contém um conjunto de classes para realizar testes unitários d
 
 O pacote config contém os arquivos responsáveis por configurar aspectos relevantes da aplicação nos seus diferentes estágios: produção, teste e desenvolvimento.
 
-## 5.2. Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+## 5.2. Visão de Caso de Uso
 
-### 5.2.1. View
+## 5.3. Visão Lógica
+
+![](http://imgur.com/SgahESN.png)
+
+## 5.4. Visão de Dados
+
+## 5.5. Visão de Implementação
+
+### 5.5.1. View
 
 Este pacote possui a funcionalidade de apresentar os dados já modelados, engloba os pacotes que contém as classes responsáveis pela interação com o usuário, de forma a gerar uma interface com este. Este pacote não deve realizar nenhum processamento de dado no framework utilizado, deixando toda a responsabilidade de processamento nas controllers.
 
-### 5.2.2. Controller
+### 5.5.2. Controller
 
 Este pacote que contém as classes responsáveis por fazer a interação entre os pacotes Model e View. Elas são como gerentes da aplicação, respondem as requisições feitas pelos usuários na interface aos objetos do modelo, estruturas de dados. Neste pacote está embutido as lógicas da aplicação e as regras de negócio. 
 
-### 5.2.3. Model
+### 5.5.3. Model
 
 Pacote que contém as classes responsáveis pelo armazenamento das classes derivadas das entidades criadas no Banco de Dados (pacote Dados) e mapeadas pelo Entity Framework (pacote Negocio).
 
 [Diagrama de Classes](Diagrama de Classes)
+
+### 5.5.3. DAL
+
+## 5.6. Visão de Implantação

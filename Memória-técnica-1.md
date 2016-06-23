@@ -15,7 +15,7 @@ Este documento tem por finalidade manter o registro das decisões arquiteturais,
 
 ### 2.1. Resumo da solução
 
-Utilização do padrão Observer para garantir a atualização do estoque a partir de entradas e saídas de grãos (milho e soja).
+Utilização do padrão _Observer_ para garantir a atualização do estoque a partir de entradas e saídas de grãos (milho e soja).
 
 ### 2.2. Fatores
 

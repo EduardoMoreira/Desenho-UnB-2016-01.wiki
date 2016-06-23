@@ -73,6 +73,8 @@
 
 >  :white_check_mark: [Plano de iteração 4](Plano de iteração 4)  
 
+>  :ballot_box_with_check: : [Plano de iteração 5](Plano de iteração 5)  
+
 ### Padrões de projeto GoF
 
 > :white_check_mark:  [Observer](Observer)

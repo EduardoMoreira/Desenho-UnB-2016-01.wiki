@@ -55,7 +55,7 @@
 
 > :ballot_box_with_check: [Diagrama de Sequência](Diagrama de Sequência)  
 
->  :white_check_mark: [Folha de Estilo](Folha de Estilo)
+> :white_check_mark: [Folha de Estilo](Folha de Estilo)
 
 > :ballot_box_with_check: [Memórias Técnicas](Memórias Técnicas)
 
@@ -73,7 +73,7 @@
 
 >  :white_check_mark: [Plano de iteração 4](Plano de iteração 4)  
 
->  :ballot_box_with_check: : [Plano de iteração 5](Plano de iteração 5)  
+>  :ballot_box_with_check: [Plano de iteração 5](Plano de iteração 5)  
 
 ### Padrões de projeto GoF
 

@@ -99,6 +99,8 @@ O pacote config contém os arquivos responsáveis por configurar aspectos releva
 
 ## 5.5. Visão de Implementação
 
+![](http://i67.tinypic.com/5lteom.png)
+
 ### 5.5.1. View
 
 Este pacote possui a funcionalidade de apresentar os dados já modelados, engloba os pacotes que contém as classes responsáveis pela interação com o usuário, de forma a gerar uma interface com este. Este pacote não deve realizar nenhum processamento de dado no framework utilizado, deixando toda a responsabilidade de processamento nas controllers.

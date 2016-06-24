@@ -93,6 +93,8 @@ O pacote config contém os arquivos responsáveis por configurar aspectos releva
 
 ## 5.3. Visão Lógica
 
+### 5.3.1. Responsabilidades por camada
+
 A camada _View_ apresenta os componentes de interface gráfica que com os quais o usuário interage. Ela se comunica com a camada _Controller_ enviando requisições. Também faz requisições a camada _Content_, que contém elementos de customização de interface gráfica (nesse caso, _Bootstrap_) e a um diretório de Imagens que contém todas as imagens da aplicação.
 
 A camada _Controller_ possui as classes responsáveis por receber as requisições das classes da camada _View_ e que se comunicam com as classes das camadas _Model_ e _DAL_.

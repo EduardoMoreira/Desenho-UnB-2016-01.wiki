@@ -93,6 +93,14 @@ O pacote config contém os arquivos responsáveis por configurar aspectos releva
 
 ## 5.3. Visão Lógica
 
+A camada _View_ apresenta os componentes de interface gráfica que com os quais o usuário interage. Ela se comunica com a camada _Controller_ enviando requisições. Também faz requisições a camada _Content_, que contém elementos de customização de interface gráfica (nesse caso, _Bootstrap_) e a um diretório de Imagens que contém todas as imagens da aplicação.
+
+A camada _Controller_ possui as classes responsáveis por receber as requisições das classes da camada _View_ e que se comunicam com as classes das camadas _Model_ e _DAL_.
+
+A camada _Model_ contém as classes que representam o domínio da aplicação.
+
+A camada _DAL_ contém as camadas responsáveis pela persistência ou recuperação de dados no banco de dados da aplicação. Comunica-se com a camada de _Controller_ respondendo às requisições feitas por essa camada.
+
 ![](http://imgur.com/SgahESN.png)
 
 ## 5.4. Visão de Dados
@@ -103,15 +111,15 @@ O pacote config contém os arquivos responsáveis por configurar aspectos releva
 
 ### 5.5.1. View
 
-Este pacote possui a funcionalidade de apresentar os dados já modelados, engloba os pacotes que contém as classes responsáveis pela interação com o usuário, de forma a gerar uma interface com este. Este pacote não deve realizar nenhum processamento de dado no framework utilizado, deixando toda a responsabilidade de processamento nas controllers.
+Este pacote possui a funcionalidade de apresentar os dados já modelados, engloba os pacotes que contém as classes responsáveis pela interação com o usuário, de forma a gerar uma interface com este. Este pacote não deve realizar nenhum processamento de dado no _framework_ utilizado, deixando toda a responsabilidade de processamento nas controllers.
 
 ### 5.5.2. Controller
 
-Este pacote que contém as classes responsáveis por fazer a interação entre os pacotes Model e View. Elas são como gerentes da aplicação, respondem as requisições feitas pelos usuários na interface aos objetos do modelo, estruturas de dados. Neste pacote está embutido as lógicas da aplicação e as regras de negócio. 
+Este pacote que contém as classes responsáveis por fazer a interação entre os pacotes _Model_ e _View_. Elas são como gerentes da aplicação, respondem as requisições feitas pelos usuários na interface aos objetos do modelo, estruturas de dados. Neste pacote está embutido as lógicas da aplicação e as regras de negócio. 
 
 ### 5.5.3. Model
 
-Pacote que contém as classes responsáveis pelo armazenamento das classes derivadas das entidades criadas no Banco de Dados (pacote Dados) e mapeadas pelo Entity Framework (pacote Negocio).
+Pacote que contém as classes responsáveis pelo armazenamento das classes derivadas das entidades criadas no Banco de Dados (pacote Dados) e mapeadas pelo _Entity Framework_ (pacote Negocio).
 
 [Diagrama de Classes](Diagrama de Classes)
 

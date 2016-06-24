@@ -1,4 +1,4 @@
-### **Versão 1.3**
+### **Versão 1.5**
 
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
@@ -7,7 +7,8 @@ Data|Versão|Descrição|Autor
 03/04/2016|1.1|Elaboração da seção 4.1|Omar Junior
 03/04/2016|1.2|Inclusão do Diagrama de Classes|Eduardo Moreira
 03/04/2016|1.3|Adaptação ASP.NET|Eduardo Moreira
-24/06/2016|1.4|Elaboração da seção 5.1|Omar Junior
+23/06/2016|1.4|Elaboração da seção 4.3|Omar Junior
+23/06/2016|1.5|Elaboração da seção 4.6|Eduardo Moreira
 
 # 1. Introdução 
 
@@ -129,7 +130,9 @@ Pacote que contém as classes responsáveis pelo armazenamento das classes deriv
 ## 4.6. Visão de Implantação
 
 A aplicação irá rodar de maneira Stand-Alone. Isso significa que não será necessária nenhuma comunicação com servidores externos ao ambiente em que a aplicação é executada.
+
 Será necessário um arquivo .mfd que será responsável por armazenar os dados gerados pela aplicação. Este arquivo funciona como uma base de dados local e não requer instalação de nenhum Sistema Gerenciador de Banco de Dados.
+
 Para o deploy, deverá ser criado um Pool de aplicação no IIS (Internet Information Services) que será rodado localmente. Isso permite que usuários externos possam acessar a aplicação, caso haja conexão com a internet.
 
 ![Diagrama de Implantação](http://oi67.tinypic.com/t0hx1c.jpg)

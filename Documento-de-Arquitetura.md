@@ -29,7 +29,7 @@ Este documento possui referência a outros artefatos que descrevem o sistema do 
 
 # 2. Visão Geral 
 
-Este documento descreve os limites da arquitetura do sistema FarManager, que será uma aplicação voltada para auxiliar as necessidades da fazenda do cliente.
+Este documento descreve os limites da arquitetura do sistema FarManager, que será uma aplicação voltada para auxiliar as necessidades no gerenciamento da fazenda do cliente.
 
 #### Este documento está organizado em seções, que estão dispostas da seguinte maneira (ocultando-se a presente seção):
 
@@ -39,7 +39,7 @@ Este documento descreve os limites da arquitetura do sistema FarManager, que ser
 
 **Visão dos casos de uso** - Esta seção apresenta o diagrama de caso de uso do projeto de forma simplificada, para entender mais sobre cada caso de uso se tem a necessidade de selecionar o caso de uso que o leitor será redirecionado.
 
-**Visão lógica** - Esta seção apresenta como será trabalhado a arquitetura da aplicação bem como a divisão dos pacotes.
+**Visões arquiteturais** - Esta seção apresenta as diferentes visões arquiteturas da aplicação.
 
 ## 2.1. Representação da Arquitetura
 

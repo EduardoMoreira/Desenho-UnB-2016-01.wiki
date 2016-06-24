@@ -19,7 +19,7 @@ Utilização do padrão _Observer_ para garantir a atualização do estoque a pa
 
 ### 2.2. Fatores
 
-* Atualização automática do estoque de grãos.
+* Prover o comportamento de atualização automática da quantidade em estoque por parte dos grãos (milho e soja) após o registro de uma entrada ou saída de Grãos. 
 
 ### 2.3. Solução
 

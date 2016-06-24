@@ -7,6 +7,7 @@ Data|Versão|Descrição|Autor
 03/04/2016|1.1|Elaboração da seção 4.1|Omar Junior
 03/04/2016|1.2|Inclusão do Diagrama de Classes|Eduardo Moreira
 03/04/2016|1.3|Adaptação ASP.NET|Eduardo Moreira
+24/06/2016|1.4|Elaboração da seção 5.1|Omar Junior
 
 # 1. Introdução 
 
@@ -57,25 +58,9 @@ A imagem a seguir apresenta como cada camada se comunica:
 
 Os requisitos não funcionais estão documentados na [Especificação Suplementar](https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Especifica%C3%A7%C3%A3o%20Suplementar) eles definem os limites do sistema que afetam de forma direta a arquitetura do sistema.
 
-# 4. Visão de Casos de Uso
+# 4. Visões Arquiteturais
 
-## 4.1. Atores
-
-### 4.1.1. Funcionário
-
-Este ator representa os funcionários que irão interagir com o sistema para realizar cadastros e visualizar os planos de manejo de gado
-
-### 4.1.2. Fazendeiro
-
-Este ator representa o dono da fazenda e herda todas as funcionalidades do funcionário, além de possuir algumas funcionalidades, como o cadastro do módulo financeiro.
-
-## 4.2 Diagrama de Caso de Uso
-
-[Modelo de caso de uso](Modelo de caso de uso)
-
-# 5. Visões Arquiteturais
-
-## 5.1. Visão Geral
+## 4.1. Visão Geral
 
 ![Visão Geral Pacote](http://i64.tinypic.com/2ic3c51.png)
 
@@ -89,11 +74,25 @@ O pacote Tests, contém um conjunto de classes para realizar testes unitários d
 
 O pacote config contém os arquivos responsáveis por configurar aspectos relevantes da aplicação nos seus diferentes estágios: produção, teste e desenvolvimento.
 
-## 5.2. Visão de Caso de Uso
+## 4.2. Visão de Caso de Uso
 
-## 5.3. Visão Lógica
+## 4.2.1. Atores
 
-### 5.3.1. Responsabilidades por camada
+### Funcionário
+
+Este ator representa os funcionários que irão interagir com o sistema para realizar cadastros e visualizar os planos de manejo de gado
+
+### Fazendeiro
+
+Este ator representa o dono da fazenda e herda todas as funcionalidades do funcionário, além de possuir algumas funcionalidades, como o cadastro do módulo financeiro.
+
+## 4.2.2. Diagrama de Caso de Uso
+
+[Modelo de caso de uso](Modelo de caso de uso)
+
+## 4.3. Visão Lógica
+
+### 4.3.1. Responsabilidades por camada
 
 A camada _View_ apresenta os componentes de interface gráfica que com os quais o usuário interage. Ela se comunica com a camada _Controller_ enviando requisições. Também faz requisições a camada _Content_, que contém elementos de customização de interface gráfica (nesse caso, _Bootstrap_) e a um diretório de Imagens que contém todas as imagens da aplicação.
 
@@ -105,26 +104,26 @@ A camada _DAL_ contém as camadas responsáveis pela persistência ou recuperaç
 
 ![](http://imgur.com/SgahESN.png)
 
-## 5.4. Visão de Dados
+## 4.4. Visão de Dados
 
-## 5.5. Visão de Implementação
+## 4.5. Visão de Implementação
 
 ![](http://i67.tinypic.com/5lteom.png)
 
-### 5.5.1. View
+### 4.5.1. View
 
 Este pacote possui a funcionalidade de apresentar os dados já modelados, engloba os pacotes que contém as classes responsáveis pela interação com o usuário, de forma a gerar uma interface com este. Este pacote não deve realizar nenhum processamento de dado no _framework_ utilizado, deixando toda a responsabilidade de processamento nas controllers.
 
-### 5.5.2. Controller
+### 4.5.2. Controller
 
 Este pacote que contém as classes responsáveis por fazer a interação entre os pacotes _Model_ e _View_. Elas são como gerentes da aplicação, respondem as requisições feitas pelos usuários na interface aos objetos do modelo, estruturas de dados. Neste pacote está embutido as lógicas da aplicação e as regras de negócio. 
 
-### 5.5.3. Model
+### 4.5.3. Model
 
 Pacote que contém as classes responsáveis pelo armazenamento das classes derivadas das entidades criadas no Banco de Dados (pacote Dados) e mapeadas pelo _Entity Framework_ (pacote Negocio).
 
 [Diagrama de Classes](Diagrama de Classes)
 
-### 5.5.3. DAL
+### 4.5.3. DAL
 
-## 5.6. Visão de Implantação
+## 4.6. Visão de Implantação

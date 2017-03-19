@@ -15,17 +15,17 @@
 
 > :white_check_mark: [Organograma](Organograma)  
 
-> :white_check_mark:  [Documento de Visão](Documento de Visão) 
+> :white_check_mark:  [Documento de Visão](Documento-de-Visão) 
 
-> :white_check_mark:  [Modelo de caso de uso](Modelo de Caso de Uso) 
+> :white_check_mark:  [Modelo de caso de uso](Modelo-de-Caso-de-Uso) 
 
-> :white_check_mark: [Contrato de Operações](Contrato de Operações) 
+> :white_check_mark: [Contrato de Operações](Contrato-de-Operações) 
 
 #### Especificação de casos de uso
 
-> :white_check_mark: [UC01 - Manter animais](UC01 - Manter animais)   
+> :white_check_mark: [UC01 - Manter animais](UC01--Manter-animais)   
 
-> :white_check_mark: [UC02 - Manter terras](UC02 - Manter terras) 
+> :white_check_mark: [UC02 - Manter terras](UC02--Manter-terras) 
 
 > :white_check_mark: [UC03 - Gerar relatório de inventário](UC03 - Gerar relatório de inventário)  
 

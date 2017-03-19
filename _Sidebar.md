@@ -7,7 +7,7 @@
 
 > :white_check_mark: [Regras de Negócio](Regras-de-Negócio)  
 
-> :white_check_mark: [Modelo de domínio](Modelo de Domínio) 
+> :white_check_mark: [Modelo de domínio](Modelo-de-Domínio) 
 
 ### Requisitos
 

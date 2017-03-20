@@ -1,9 +1,6 @@
 ### **Versão 1.9**
 
-### Histórico da Revisão
-Data|Versão|Descrição|Autor
------|------|---------|-------
-20/03/2017|1.0|creation of document|João
+
 
 # 1. Introdução
 ## 1.1. Finalidade

@@ -3,17 +3,7 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-21/03/2016|1.0|Criação do documento|Matheus Silva e Eduardo Moreira
-23/03/2016|1.1|Elaboração da seção 3.1|Eduardo Moreira
-25/03/2016|1.2|Elaboração da seção 3.2|Eduardo Moreira
-27/03/2016|1.3|Elaboração da seção 3.3|Omar Junior
-27/03/2016|1.4|Elaboração da seção 3.4 e 3.5|Eduardo Moreira
-28/03/2016|1.5|Elaboração da seção 3.6|Eduardo Moreira
-31/03/2016|1.6|Revisão das seções 1.2, 2.2, 2.3, 3.1, 3.2, 3.4, 3.5|Ebenezer Andrade e Omar Junior
-01/04/2016|1.7|Elaboração da seção 4.1|Omar Junior
-02/04/2016|1.8|Elaboração da seção 4.2|Eduardo Moreira
-03/04/2016|1.9|Elaboração das seções 5, 6 e 7 e revisão do documento|Eduardo Moreira
-
+20/03/2017|1.0|creation of document|João
 
 # 1. Introdução
 ## 1.1. Finalidade
